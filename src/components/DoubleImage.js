@@ -1,52 +1,67 @@
 import React from "react";
-import "../DoubleImage.css";
-import bg1 from "../images/Home/Background+Shadow-1.png";
-import bg2 from "../images/Home/Background+Shadow.png";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "../DoubleImage.css"; // Custom styling
+import service1 from "../images/Home/Background+Shadow.png";
+import service2 from "../images/Home/Background+Shadow-1.png";
 
 const DoubleImage = () => {
+  const services = [
+    {
+      heading: (
+        <>
+          Go green with sustainably <br /> responsible packaging
+        </>
+      ), // Using JSX to handle <br />
+      subheading: "ECO-FRIENDLY PACKAGING", // Subheading for the first service
+      image: service1,
+      buttonText: "Browse products", // Dynamic button text
+    },
+    {
+      heading: (
+        <>
+          Design Packaging’s mission <br /> towards a greener future
+        </>
+      ), // Using JSX to handle <br />
+      subheading: "SUSTAINABILITY EFFORTS", // Subheading for the second service
+      image: service2,
+      buttonText: "Learn how we do it", // Dynamic button text
+    },
+  ];
+
   return (
-    <section className="sustainable-future-section">
+    <div className="creative-services-section">
+      {/* Row 1: Centered Heading and Subheading */}
       <div className="container">
-        <h2 className="section-heading">Let’s create a sustainable future together</h2>
-        <p className="section-description">
-          Join us in building a world that thrives on sustainability, innovation, and collaboration.
-        </p>
-
-        <div className="row align-items-center">
-          {/* Left Column */}
-          <div className="col-md-6 text-center">
-            <div
-              className="image-content-box left-box"
-              style={{ backgroundImage: `url(${bg1})` }}
-            >
-              <div className="overlay-content">
-                <h3 className="image-heading">Innovative Solutions</h3>
-                <p className="content-description">
-                  Discover how we implement forward-thinking strategies to drive progress and create a sustainable impact for generations to come.
-                </p>
-                <button className="btn btn-primary">Learn More</button>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column */}
-          <div className="col-md-6 text-center">
-            <div
-              className="image-content-box right-box"
-              style={{ backgroundImage: `url(${bg2})` }}
-            >
-              <div className="overlay-content">
-                <h3 className="image-heading">Empowering Change</h3>
-                <p className="content-description">
-                  Join us in creating opportunities that empower communities and foster collaboration for a better future.
-                </p>
-                <button className="btn btn-primary">Learn More</button>
-              </div>
-            </div>
-          </div>
+      <div className="row">
+        <div className="col-12 text-left"> {/* Aligning to the left */}
+          <h2 className="section-heading">
+            Let’s create a sustainable future together
+          </h2>
+          <p className="section-description">
+            Grow your business with eco-friendly alternatives to packaging.
+          </p>
         </div>
       </div>
-    </section>
+
+      {/* Row 2: Left and Right Image Layout */}
+      <div className="row mt-4">
+        {services.map((service, index) => (
+          <div className="col-md-6 text-center" key={index}>
+            <div className="vv-service-card">
+              <img src={service.image} alt={service.subheading} className="img-fluid" />
+              <div className="service-content">
+                <h4 className="service-subheading-vv">{service.subheading}</h4> {/* Subheading for each service */}
+                <h3 className="service-heading-vv">{service.heading}</h3> {/* Heading for each service */}
+                <button className="service-button-vv">{service.buttonText}</button> {/* Dynamic Button Text */}
+              </div>
+            </div>
+          </div>
+          
+        ))}
+      </div>
+    </div>
+    </div>
+
   );
 };
 

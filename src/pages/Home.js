@@ -7,6 +7,8 @@ import ServicesSlider from '../components/Serviceslider';
 import ProductPackagingSec from '../components/ProductPackagingSec';
 import ShopPackagingSec from '../components/ShopPackagingSec';
 import DoubleImage from '../components/DoubleImage';
+import PakFactoryDifference from '../components/PakFactoryDifference';
+import ServicesSection from '../components/ServicesSection';
 
 
 
@@ -20,6 +22,9 @@ const Home = () => {
                    <ProductPackagingSec/>
                    <ShopPackagingSec/>
                    <DoubleImage />
+                   <PakFactoryDifference />
+                   <ServicesSection/>
+
 
 
 

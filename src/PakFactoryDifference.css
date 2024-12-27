@@ -1,0 +1,73 @@
+/* PakFactoryDifference.css */
+
+.pakfactory-difference {
+  text-align: center;
+  padding: 0px 20px;
+  background-color: #ffffff00;
+  margin-top: -100px;
+}
+
+.pakfactory-difference .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.circle-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  animation: rotate 10s infinite linear; /* Animation for rotation */
+}
+
+.circle-image {
+  width: 75%;
+  height: auto;
+  padding: 5px;
+  object-fit: cover;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 20px;
+  }
+
+  .circle-image-container {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 18px;
+  }
+
+  .circle-image-container {
+    width: 120px;
+    height: 120px;
+  }
+}
