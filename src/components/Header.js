@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 import logoimage from "../images/Layer_1.png";
-import "bootstrap/dist/css/bootstrap.min.css";
 import "../Header.css"; // Include your custom CSS
 import { Link } from 'react-router-dom';
 
