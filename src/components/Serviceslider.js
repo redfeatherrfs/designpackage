@@ -1,10 +1,8 @@
 import React from "react";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay } from "swiper/modules"; // Corrected import
-import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/pagination";
-import "../ServicesSlider.css"; // Add CSS here
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import "../ServicesSlider.css"; // Custom styles
 import customserviceimage1 from '../images/icon-CustomSize.svg fill.png';
 import customserviceimage2 from '../images/icon-End-to-end-solution.svg.png';
 import customserviceimage3 from '../images/icon-Expert-Support.svg.png';
@@ -13,6 +11,7 @@ import customserviceimage5 from '../images/icon-CustomSize.svg fill.png';
 import customserviceimage6 from '../images/icon-End-to-end-solution.svg.png';
 import customserviceimage7 from '../images/icon-Expert-Support.svg.png';
 import customserviceimage8 from '../images/icon-The-PakFactory-promise.svg fill.png';
+
 const ServicesSlider = () => {
     const services = [
         {
@@ -64,44 +63,67 @@ const ServicesSlider = () => {
             "Enjoy and enlighten your audiences with our cartoon animations. Our team will create animated cartoons that entertain, soothe the heart, and educate.",
         }
     ];
-    
-  
-  return (
-    <section id="servicesslider" className="servicesslider">
-      <div className="container">
-        <h2 className="choose-service-heading font-weight-bold">
-        We are your best solution for <span className="lightblue-h2">Product Packaging</span>
-        </h2>
-        <p className="choose-service-description">
-          As a premium video production company, we offer a wide range of services, including
-        </p>
-        <Swiper
-          modules={[ Pagination, Autoplay]}
-          spaceBetween={20}
-          slidesPerView={1}
-        
-          pagination={{ clickable: true }}
-          autoplay={{ delay: 3000 }}
-          breakpoints={{
-            576: { slidesPerView: 1 },
-            768: { slidesPerView: 2 },
-            1024: { slidesPerView: 4 },
-          }}
-          className="services-swiper"
-        >
-          {services.map((service, index) => (
-            <SwiperSlide key={index} className="service-item">
-              <div className="service-card">
-                <img src={service.image} alt={service.title} className="service-icon" />
-                <h4 className="service-title">{service.title}</h4>
-                <p className="service-description">{service.description}</p>
+
+    const settings = {
+      dots: false,  // Set this to false to remove the dots
+      infinite: true,
+      speed: 500,
+      slidesToShow: 4,
+      slidesToScroll: 1,
+      responsive: [
+        {
+          breakpoint: 1024,
+          settings: {
+            slidesToShow: 2,
+          },
+        },
+        {
+          breakpoint: 768,
+          settings: {
+            slidesToShow: 2,
+          },
+        },
+        {
+          breakpoint: 600,
+          settings: {
+            slidesToShow: 2,
+          },
+        },
+        {
+          breakpoint: 576,
+          settings: {
+            slidesToShow: 1,
+          },
+        },
+
+
+
+      ],
+  };
+
+    return (
+      <section id="servicesslider" className="servicesslider">
+        <div className="container">
+          <h2 className="choose-service-heading font-weight-bold">
+            We are your best solution for <span className="lightblue-h2">Product Packaging</span>
+          </h2>
+          <p className="choose-service-description">
+            As a premium video production company, we offer a wide range of services, including
+          </p>
+          <Slider {...settings}>
+            {services.map((service, index) => (
+              <div key={index} className="service-item">
+                <div className="service-card">
+                  <img src={service.image} alt={service.title} className="service-icon" />
+                  <h4 className="service-title">{service.title}</h4>
+                  <p className="service-description">{service.description}</p>
+                </div>
               </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
-      </div>
-    </section>
-  );
+            ))}
+          </Slider>
+        </div>
+      </section>
+    );
 };
 
 export default ServicesSlider;

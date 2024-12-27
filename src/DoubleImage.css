@@ -1,0 +1,72 @@
+/* Section Styling */
+.sustainable-future-section {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.section-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #010935;
+  margin-bottom: 20px;
+}
+
+.section-description {
+  font-size: 1rem;
+  color: #646464;
+  margin-bottom: 40px;
+}
+
+/* Image Content Boxes */
+.image-content-box {
+  position: relative;
+  height: 300px; /* Adjust the height as needed */
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-box {
+  background-image: url("./images/Home/Background+Shadow-1.png");
+}
+
+.right-box {
+  background-image: url("./images/Home/Background+Shadow.png");
+}
+
+/* Overlay Content */
+.overlay-content {
+  color: white;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Optional for better contrast */
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%; /* Width of the content box */
+}
+
+.image-heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.content-description {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  margin-top: 10px;
+  background-color: #512f90;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #3a2370;
+}

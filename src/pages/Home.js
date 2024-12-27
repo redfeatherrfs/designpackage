@@ -5,6 +5,8 @@ import BannerSec from '../components/BannerSection';
 import LogoSection from '../components/logos';
 import ServicesSlider from '../components/Serviceslider';
 import ProductPackagingSec from '../components/ProductPackagingSec';
+import ShopPackagingSec from '../components/ShopPackagingSec';
+import DoubleImage from '../components/DoubleImage';
 
 
 
@@ -16,6 +18,8 @@ const Home = () => {
                    <LogoSection />
                    <ServicesSlider/>
                    <ProductPackagingSec/>
+                   <ShopPackagingSec/>
+                   <DoubleImage />
 
 
 

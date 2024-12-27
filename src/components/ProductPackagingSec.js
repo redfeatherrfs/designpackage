@@ -39,10 +39,10 @@ const ProductPackagingSec = () => {
       </div>
 
       {/* Second Container with Image Boxes */}
-      <div className="custom-container my-5">
+      <div className="custom-container">
         <div className="row">
           {/* First Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-4 col-sm-4 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article1} className="custom-img-fluid" alt="Image 1" />
               <h4 className="custom-image-heading">Heading 1</h4>
