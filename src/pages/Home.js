@@ -21,6 +21,7 @@ const Home = () => {
                 description="Transform your brand with our top-tier design and printing services.
                             With captivating visuals and flawless printing, we provide outstanding
                             results that will make a memorable impact."
+                textColor='white'
             />
             <LogoSection />
             <ServicesSlider />
