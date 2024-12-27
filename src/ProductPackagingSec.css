@@ -1,0 +1,157 @@
+/* Wrapper for the entire section */
+.custom-product-packaging-wrapper {
+  padding: 20px 15px;
+  background-color: #f9f9f9; /* Optional background color for the section */
+}
+
+/* Container */
+.custom-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+.custom-section-heading {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Section Description */
+.custom-section-description {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Button */
+.custom-section-button {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 20px;
+  background-color: #00000000;
+  border: 1px solid;
+  color: #000000;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-section-button:hover {
+  background-color: #00000000;
+  border: 1px solid;
+  color: #000000;
+}
+
+/* Image Box Container */
+.custom-image-box {
+  background-color: white;
+  border-radius: 8px;
+  padding-bottom: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Image Styling */
+.custom-img-fluid {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Image Box Heading */
+.custom-image-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  text-align: left;
+  padding-left: 10px;
+
+}
+
+/* Image Box Description */
+.custom-image-description {
+  font-size: 14px;
+  color: #666;
+  text-align: left;
+  padding-left: 10px;
+}
+
+/* Responsive Grid Layout */
+@media (min-width: 1200px) {
+  .custom-col-img {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .custom-col-img {
+    flex: 0 0 33.333%;
+    max-width: 33.333%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .custom-col-img {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 767px) {
+  .custom-col-img {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 15px;
+  }
+}
+
+/* Spacing between columns */
+.custom-col-img {
+  padding: 10px;
+}
+
+
+.custom-image-box-vv {
+  background-image: url('images/Home/1Container.png');
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(58, 58, 58, 0.13);
+  border-radius: 8px;
+  padding-bottom: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.custom-image-heading-vv {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-top: 38px;
+  text-align: left;
+  padding-left: 30px;
+
+}
+.custom-section-button-vv {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 0px;
+  margin: 0px 30px;
+  background-color: #00000000;
+  border: 1px solid;
+  color: #000000;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+

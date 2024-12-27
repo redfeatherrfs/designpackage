@@ -1,13 +1,28 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import HeaderSection from '../components/Header';
+import BannerSec from '../components/BannerSection';
+import LogoSection from '../components/logos';
+import ServicesSlider from '../components/Serviceslider';
+import ProductPackagingSec from '../components/ProductPackagingSec';
+
+
 
 const Home = () => {
     return (
-        <div>
-            <h1>Home Page</h1>
-            <p>Welcome to our website!</p>
-            <Link to="/about">Go to About Us</Link>
-        </div>
+        <>
+                   <HeaderSection/>
+                   <BannerSec/>
+                   <LogoSection />
+                   <ServicesSlider/>
+                   <ProductPackagingSec/>
+
+
+
+
+
+
+        </>
     );
 };
 
