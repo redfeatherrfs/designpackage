@@ -1,0 +1,110 @@
+/* Full width section styles */
+.full-width-section {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+  overflow: hidden;
+  text-align: center;
+}
+
+.full-width-section h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #333;
+  text-align: left; /* Align the heading to the left */
+  padding-left: 15px; /* Optional: Add some padding for consistency */
+}
+
+
+.full-width-section p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  color: #666;
+  text-align: left;
+  padding-left: 15px;
+}
+
+/* Swiper styles */
+.swiper {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.swiper-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.swiper-slide {
+  display: flex;
+  flex-direction: column;
+  
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.swiper-slide:hover {
+  transform: scale(1.05);
+}
+.swiper-backface-hidden .swiper-slide {
+  border-radius: 18px;
+}
+
+.swiper-slide img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.swiper-slide h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+  text-align: left; /* Ensure text is left-aligned */
+  width: 100%; /* Ensure it spans the full width of the box */
+  padding-left: 15px; /* Add padding for better spacing */
+}
+
+
+.swiper-slide p {
+  font-size: 0.9rem;
+  color: #666;
+  text-align: left;
+  padding-left: 15px;
+}
+
+/* Custom Swiper Pagination - Dash Style */
+.swiper-pagination .swiper-pagination-bullet {
+  width: 30px;
+  height: 3px; /* Make the bullet a dash */
+  border-radius: 0; /* Remove the border radius to keep it a straight line */
+  margin-top: 0 5px; /* Adjust spacing between the dashes */
+  background-color: #C1C7D0; /* Set the color for the dashes */
+}
+
+.swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #36B37E; /* Set color for the active dash */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .full-width-section {
+    padding: 20px 10px;
+  }
+
+  .full-width-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .full-width-section p {
+    font-size: 0.9rem;
+  }
+}
