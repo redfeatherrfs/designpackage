@@ -6,6 +6,7 @@ import LogoSection from '../components/logos';
 import ServicesSlider from '../components/Serviceslider';
 import ProductPackagingSec from '../components/ProductPackagingSec';
 import bannerimg from "../images/Home/bg1232.png";
+import Footer from '../components/Footer';
 
 
 
