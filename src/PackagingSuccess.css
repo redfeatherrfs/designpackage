@@ -1,0 +1,66 @@
+/* PackagingSuccess.css */
+/* Icon image inside the card */
+.icon-img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 15px;
+  text-align: left;
+  display: block; /* Ensures icon aligns on its own line */
+}
+
+/* Card icon styling */
+.card-icon img {
+  text-align: left;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+  display: inline-block; /* Ensures alignment with text */
+}
+
+/* Ensure the section image is responsive */
+.packaging-image {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Card styling */
+.packaging-card {
+  border-radius: 8px;
+  text-align: left;
+  display: flex; /* Use flexbox for alignment */
+  flex-direction: column; /* Stack items vertically */
+  align-items: flex-start; /* Align content to the left */
+}
+
+/* Section title styling */
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Highlighted text color */
+.highlighted-text {
+  color: #36b37e;
+}
+
+/* Section background and padding */
+.packaging-success-section {
+  padding: 60px 0;
+  background-color: #f5f5f5;
+}
+
+/* Card title styling */
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #010935;
+  text-align: left;
+}
+
+/* Card text styling */
+.card-text {
+  font-size: 16px;
+  color: #555;
+  text-align: left;
+}
