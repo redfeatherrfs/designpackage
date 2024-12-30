@@ -12,7 +12,7 @@
 }
 
 /* Adding overlay */
-/* .how-it-works::before {
+.how-it-works::before {
     content: '';
     position: absolute;
     top: 0;
@@ -21,7 +21,7 @@
     bottom: 0;
     background: rgba(0, 0, 0, 0.205);
     z-index: 1;
-} */
+}
 
 /* Ensure content inside the section is not hidden behind the overlay */
 .banner-section {
