@@ -25,7 +25,10 @@ const ProductPackagingSec = () => {
         <div className="row">
           {/* Left Column with Heading and Description */}
           <div className="col-8">
-            <h2 className="custom-section-heading">Custom Design and Packaging Services</h2>
+            <h2 className="custom-section-heading">
+            Custom Design and <span className="green-h2"> Packaging Services</span>
+            </h2>
+           
             <p className="custom-section-description">
             One-stop shop for custom design and packaging, from concept to delivery.
             </p>
@@ -182,7 +185,7 @@ const ProductPackagingSec = () => {
             <div className="custom-image-box text-center">
               <img src={Article14} className="custom-img-fluid" alt="Image 2" />
               <h4 className="custom-image-heading">Card Inserts</h4>
-              <p className="custom-image-description">Custom-designed inserts made from cardstock are often used for product information, marketing messages, or promotional offers.</p>
+              <p className="custom-image-description">Custom inserts crafted from cardstock are used for product details, marketing, or promotions.</p>
             </div>
           </div>
 

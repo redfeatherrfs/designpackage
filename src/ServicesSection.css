@@ -1,0 +1,118 @@
+.services-section {
+  text-align: center;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  padding-bottom: 20px;
+}
+
+.services-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap; /* Tabs को अगले row में जाने की अनुमति देगा */
+  justify-content: center; /* Tabs को center में रखेगा */
+  align-items: center;
+  gap: 15px; /* Tabs के बीच में spacing */
+  margin-top: 20px;
+  margin-bottom: 30px;
+  padding: 0 10px; /* Left और Right padding जोड़ता है */
+  box-sizing: border-box; /* Padding को content के अंदर गिनेगा */
+}
+
+.tab-button {
+  background-color: transparent;
+  border: none;
+  padding: 10px 15px; /* Padding को थोड़ा बढ़ाया गया */
+  cursor: pointer;
+  font-size: 14px; /* Font size mobile view के लिए थोड़ा छोटा */
+  color: #000;
+  text-align: center;
+  white-space: nowrap; /* Text को wrap होने से रोकता है */
+  overflow: hidden; /* Text overflow को छिपाता है */
+  text-overflow: ellipsis; /* Long text के लिए ellipsis जोड़ता है */
+  position: relative;
+}
+
+.tab-button.active-tab {
+  color: rgb(0, 0, 0);
+  font-weight: 700;
+}
+
+.tab-button.active-tab::after {
+  content: "";
+  position: absolute;
+  bottom: -5px; /* Adjusts the position of the line */
+  left: 0;
+  height: 3px; /* Thickness of the line */
+  width: 100%; /* Matches the text content's width */
+  background-color: #000000; /* Line color */
+  border-radius: 2px;
+}
+
+.tab-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default: 4 boxes per row */
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.service-box {
+  background-color: #e5fff1;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service-box .icon {
+  margin-bottom: 10px;
+}
+
+.service-box .icon img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+.service-box h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.service-box p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .tab-content {
+    grid-template-columns: repeat(3, 1fr); /* 3 boxes per row on tablets */
+  }
+}
+
+@media (max-width: 767px) and (min-width: 576px) {
+  .tab-content {
+    grid-template-columns: repeat(2, 1fr); /* 2 boxes per row for screens between 576px and 767px */
+  }
+}
+
+@media (max-width: 576px) {
+  .tabs {
+    gap: 10px; /* Mobile view के लिए spacing कम */
+    padding: 0 5px; /* Extra compact padding */
+  }
+
+  .tab-button {
+    flex: 1 1 auto; /* Tabs को flexible बनाता है */
+    padding: 8px 10px; /* थोड़ा compact padding */
+  }
+
+  .tab-content {
+    grid-template-columns: repeat(1, 1fr); /* 1 box per row on mobile */
+  }
+}

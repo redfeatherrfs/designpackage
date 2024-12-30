@@ -39,11 +39,7 @@ const features = [
     image: PackingTape,
     description: 'Safe, tamper-evident, child-resistant, and withstands various conditions.',
   },
-  {
-    title: 'Card Inserts',
-    image: CardInserts,
-    description: 'Custom card inserts to add a personal touch to your packaging.',
-  },
+
 ];
 
 const ShopPackagingSec = () => {
@@ -86,8 +82,8 @@ const ShopPackagingSec = () => {
 
   return (
     <section className="full-width-section" style={{ width: '100%', margin: '0 auto' }}>
-      <h2>Shop packaging solutions by industry needs</h2>
-      <p>Find the perfect packaging solutions tailored to your industry niche.</p>
+      <h2>Design and Packaging Services for Diverse Industries</h2>
+      <p>We work in many industries; some are diverse and require unique packaging solutions.</p>
 
       <div className="swiper">
         <div className="swiper-wrapper">

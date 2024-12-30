@@ -37,12 +37,10 @@
 }
 
 /* Styling for the service subheading */
-.service-subheading-vv {
-  font-size: 14px;
-  font-weight: 600;
+.service-description-vv{
+  font-size: 18px;
   color: #ffffff; /* You can adjust the color as needed */
   margin-top: 5px;
-  letter-spacing: 3px; /* Adjust the letter spacing as needed */
 }
 .service-button-vv{
   background-color: #00000000;
