@@ -1,0 +1,44 @@
+.packaging-section {
+  padding: 60px 0;
+  background-color: #f9f9f9;
+}
+
+.packaging-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.packaging-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 40px;
+  text-align: justify;
+  padding-right: 50px;
+}
+
+.packaging-card {
+  border: none;
+  background-color: transparent;
+}
+
+.packaging-card .card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.packaging-card .card-text {
+  font-size: 14px;
+  color: #777;
+}
+
+.packaging-image {
+  width: 80%;
+  height: auto;
+  border-radius: 8px;
+}
+.custom-packaging-row {
+  padding-left: 0px;
+}

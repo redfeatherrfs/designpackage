@@ -2,8 +2,8 @@ import React from 'react';
 import '../Banner Sec.css'; // Ensure to import the CSS file
 
 
-const BannerSection = ({bgImg, heading, description, textColor = 'black'}) => {
-    
+const BannerSection = ({ bgImg, heading, description, textColor = 'black' }) => {
+
     return (
         <section className="how-it-works" style={{ backgroundImage: `url(${bgImg})` }}>
             <div className="container">

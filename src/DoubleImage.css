@@ -1,0 +1,65 @@
+.vv-service-card {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+.vv-service-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.creative-services-section{
+  background-color: #f8f9f9;
+  padding-bottom: 120px;
+}
+
+.service-content {
+  position: absolute;
+  bottom: 30px; /* Align content to the bottom */
+  left: 30px; /* Align content to the left */
+  transform: translate(0, 0); /* Remove centering transform */
+  text-align: left;
+  color: #fff; /* White text for better contrast */
+  padding: 10px; /* Optional padding */
+  border-radius: 10px;
+}
+
+.section-heading {
+  font-size: 28px;
+  font-weight: 700;
+}
+/* Styling for the service heading */
+.service-heading-vv {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff; /* Adjust the color if needed */
+  margin-top: 10px;
+}
+
+/* Styling for the service subheading */
+.service-description-vv{
+  font-size: 18px;
+  color: #ffffff; /* You can adjust the color as needed */
+  margin-top: 5px;
+}
+.service-button-vv{
+  background-color: #00000000;
+  color: white;
+  padding: 10px 20px;
+  border: 1px solid;
+  border-color: #ffffff;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px; 
+  transition: background-color 0.3s ease;
+}
+@media (max-width: 768px) {
+  .service-heading-vv {
+    font-size: 20px;
+  }
+  .section-heading {
+    font-size: 24px;
+}
+}

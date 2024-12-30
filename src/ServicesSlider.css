@@ -1,101 +1,109 @@
-/* Section Styles */
+/* General Styles */
 .servicesslider {
-  padding: 50px 20px;
-  background-color: #ffffff;
-  text-align: left; /* Align all content in the section to the left */
+  padding: 40px;
 }
 
-.servicesslider .choose-service-heading {
-  font-size: 2rem;
-  font-weight: bold;
+
+.choose-service-heading {
+  font-size: 28px;
+  text-align: left;
   margin-bottom: 10px;
-  text-align: left; /* Ensure title is aligned left */
+  color: #333;
+  font-weight: 700;
+  padding-left: 15px;
 }
 
-.servicesslider .choose-service-description {
-  font-size: 1.1rem;
-  margin-bottom: 40px;
-  color: #666;
-  text-align: left; /* Align description to the left */
+.choose-service-heading .lightblue-h2 {
+  color: #36B37E; /* Light blue color for highlight */
 }
 
-.lightblue-h2 {
-  color: #40C173;
+.choose-service-description {
+  font-size: 16px;
+  text-align: left;
+  margin-bottom: 30px;
+  color: #555;
+  padding-left: 15px;
+
 }
 
-/* Swiper Styles */
-.services-swiper {
-  margin-top: 20px;
-  position: relative;
-  padding-bottom: 50px; /* Space for pagination */
-  height: 350px;
+/* Slick Slider Specific Styles */
+.slick-slide {
+  padding: 10px;
+  transition: all 0.3s ease-in-out;
 }
 
-.service-item {
-  display: flex;
-  justify-content: flex-start; /* Align the items inside each card to the left */
-  align-items: flex-start;
-  flex-direction: column;
+.service-card {
   background: #f9f9f9;
+  border: 1px solid  #f9f9f9;
   border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
   padding: 20px;
-  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease;
-  text-align: left; /* Align the text within each item to the left */
-}
-
-.service-item:hover {
-  transform: translateY(-10px);
-}
-
-.service-card img {
-  width: 60px;
-  margin-bottom: 15px;
-}
-
-.service-card .service-title {
-  font-size: 1.2rem;
-  font-weight: bold;
-  margin-bottom: 10px;
-  color: #333;
-  text-align: left; /* Align title text to the left */
-}
-
-.service-card .service-description {
-  font-size: 1rem;
-  color: #666;
-  text-align: left; /* Align description text to the left */
-}
-
-/* Swiper Navigation and Pagination */
-.swiper-button-next,
-.swiper-button-prev {
-  color: #333;
-}
-
-.swiper-pagination {
-  position: absolute;
-  bottom: 10px; /* Adjusts the position below the slider */
-  left: 0;
-  right: 0;
-  text-align: center;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: auto; /* Fixed height for all cards */
 }
 
-.swiper-pagination-bullet {
-  width: 10px;
-  height: 10px;
-  background: #40C173;
-  opacity: 0.7;
-  transition: all 0.3s ease;
-  border-radius: 50%;
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
-.swiper-pagination-bullet-active {
-  background: #215E89;
-  opacity: 1;
-  transform: scale(1.2); /* Slightly enlarge the active bullet */
+.service-icon {
+  max-width: 30%;
+  margin: 0 10px 10px 0;
+  align-self: flex-start;
+}
+
+.service-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.service-description {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .choose-service-heading {
+      font-size: 24px;
+  }
+
+  .service-card {
+      padding: 15px;
+  }
+
+  .service-title {
+      font-size: 16px;
+  }
+
+  .service-description {
+      font-size: 13px;
+  }
+}
+
+@media (max-width: 576px) {
+  .choose-service-heading {
+      font-size: 22px;
+  }
+
+  .service-card {
+      padding: 10px;
+  }
+
+  .service-title {
+      font-size: 15px;
+  }
+
+  .service-description {
+      font-size: 12px;
+  }
 }
