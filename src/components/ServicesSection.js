@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "../App.css";
+import "../ServicesSection.css";
 import { FaBox, FaPaintBrush, FaWrench, FaShippingFast, FaCogs } from "react-icons/fa";  // Importing icons
 
 const App = () => {
