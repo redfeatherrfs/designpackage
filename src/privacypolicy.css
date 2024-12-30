@@ -1,0 +1,33 @@
+/* privacypolicy.css */
+.privacy-policy-container {
+  color: #333;
+  padding: 20px;
+}
+
+.privacy-policy-section {
+  margin-bottom: 1.5em;
+}
+
+.privacy-policy-title {
+  color: #000000;
+  font-size: 20px;
+  margin-top: 1.2em;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 0.3em;
+}
+
+.privacy-policy-subtitle {
+  color: #000000;
+  font-size: 18px;
+  margin-top: 1em;
+}
+
+.privacy-policy-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 1em;
+}
+
+.privacy-policy-indent {
+  margin-left: 1em;
+}
