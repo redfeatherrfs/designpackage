@@ -1,0 +1,89 @@
+.about-us-page {
+    .sub-heading {
+        color: #36B37E;
+        font-size: 14px;
+        text-transform: uppercase;
+        font-family: "Inter", serif;
+        font-weight: 600;
+        letter-spacing: 3px;
+    }
+
+    .main-heading {
+        color: #212427;
+        font-size: 37px;
+        font-family: "Inter", serif;
+        font-weight: 700;
+
+    }
+
+    .designed-for-businesses-section {
+        .main-heading {
+            width: 70%;
+        }
+    }
+
+    .generate-results-section {
+        background-color: #F2F2F2;
+
+        .main-heading {
+            width: 40%;
+        }
+    }
+
+    .endless-results-section{
+        
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .about-us-page {
+        .designed-for-businesses-section {
+            .main-heading {
+                width: 100%;
+            }
+        }
+
+        .generate-results-section {
+            .main-heading {
+                width: 55%;
+            }
+        }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .about-us-page {
+        .designed-for-businesses-section {
+            .main-heading {
+                width: 65%;
+            }
+        }
+
+        .generate-results-section {
+            .main-heading {
+                width: 70%;
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .about-us-page {
+        .designed-for-businesses-section {
+            .main-heading {
+                width: 100%;
+                font-size: 30px;
+            }
+        }
+
+        .generate-results-section {
+            .main-heading {
+                width: 100%;
+                font-size: 30px;
+            }
+        }
+    }
+}

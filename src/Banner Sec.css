@@ -1,126 +1,137 @@
 .how-it-works {
-  position: relative;
-  background-image: url('images/Home/bg123\ 2.png');
-  background-size: cover;
-  background-position: center;
-  min-height: 90vh;
-  margin-top: -140px;
-  display: flex;
-  justify-content: flex-start; /* Aligns content to the left */
-  align-items: center; /* Vertically centers content */
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh;
+    margin-top: -140px;
+    display: flex;
+    justify-content: flex-start;
+    /* Aligns content to the left */
+    align-items: center;
+    /* Vertically centers content */
 }
 
 /* Adding overlay */
 .how-it-works::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.205); /* Semi-transparent black overlay */
-  z-index: 1; /* Places the overlay above the background */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.205);
+    z-index: 1;
 }
 
 /* Ensure content inside the section is not hidden behind the overlay */
 .banner-section {
-  display: flex;
-  justify-content: flex-start; /* Aligns content to the left */
-  align-items: center; /* Vertically centers content */
-  padding: 50px;
-  width: 100%;
-  height: 100%; /* Ensures it takes up the full height of the parent container */
-  margin: 0 auto; /* Centers the container horizontally */
-  position: relative; /* To stack on top of the overlay */
-  z-index: 2; /* Ensures the content is above the overlay */
+    display: flex;
+    justify-content: flex-start;
+    /* Aligns content to the left */
+    align-items: center;
+    /* Vertically centers content */
+    padding: 50px;
+    width: 100%;
+    height: 100%;
+    /* Ensures it takes up the full height of the parent container */
+    margin: 0 auto;
+    /* Centers the container horizontally */
+    position: relative;
+    /* To stack on top of the overlay */
+    z-index: 2;
+    /* Ensures the content is above the overlay */
 }
 
 .banner-content {
-  color: white; /* Ensures the text is visible over the background */
-  text-align: left; /* Aligns the text to the left */
+    color: white;
+    /* Ensures the text is visible over the background */
+    text-align: left;
+    /* Aligns the text to the left */
 }
 
 .banner-content h1 {
-  font-size: 50px;
-  font-weight: 800; /* Corrected font weight to 800 */
+    font-size: 50px;
+    font-weight: 800;
+    /* Corrected font weight to 800 */
 }
 
 .banner-content p {
-  font-size: 1rem;
-  margin: 20px 0;
-  text-align: justify;
+    font-size: 1rem;
+    margin: 20px 0;
+    text-align: justify;
 }
 
 .banner-button {
-  background-color: #36b37e;
-  color: white;
-  padding: 10px 20px;
-  border: 1px solid;
-  border-color: #36b37e;
-  border-radius: 8px;
-  font-weight: 600;
-  font-size: 1rem;
-  cursor: pointer;
-  margin-right: 20px; 
-  transition: background-color 0.3s ease;
+    background-color: #36b37e;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid;
+    border-color: #36b37e;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 20px;
+    transition: background-color 0.3s ease;
 }
 
 .banner-button:hover {
-  background-color: #fff;
-  border: 1px solid;
-  color: #36b37e;
-  border-color: #fff !important;
+    background-color: #fff;
+    border: 1px solid;
+    color: #36b37e;
+    border-color: #fff !important;
 }
 
-.banner-button-v2{
-  background-color: #ffffff;
-  color: #36b37e;
-  border-color: #fff !important;
-  padding: 10px 20px;
-  border: 1px solid;
-  border-radius: 8px;
-  font-size: 1rem;
-  cursor: pointer;
-  font-weight: 600;
-  margin-right: 20px; 
-  transition: background-color 0.3s ease;
+.banner-button-v2 {
+    background-color: #ffffff;
+    color: #36b37e;
+    border-color: #fff !important;
+    padding: 10px 20px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    margin-right: 20px;
+    transition: background-color 0.3s ease;
 }
 
-.banner-button-v2:hover{
-  background-color: #36b37e;
-  color: #fff;
-  border: 1px solid;
-  border-color: #36b37e !important;
+.banner-button-v2:hover {
+    background-color: #36b37e;
+    color: #fff;
+    border: 1px solid;
+    border-color: #36b37e !important;
 }
 
 .banner-image img {
-  max-width: 100%;
-  height: auto;
-  object-fit: cover;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
 }
 
 @media (max-width: 768px) {
-  .banner-content h1 {
-    font-size: 30px;
-  }
+    .banner-content h1 {
+        font-size: 30px;
+    }
 
-  .banner-section {
-    align-items: center; /* Vertically centers content */
-    padding: 0px;
-  }
+    .banner-section {
+        align-items: center;
+        /* Vertically centers content */
+        padding: 0px;
+    }
 
-  .banner-image img {
-    margin-top: 30px;
-  }
+    .banner-image img {
+        margin-top: 30px;
+    }
 
-  .how-it-works {
-    background-position: center;
-    padding-top: 138px;
-    padding-bottom: 40px;
-    min-height: 0%;
-  }
+    .how-it-works {
+        background-position: center;
+        padding-top: 138px;
+        padding-bottom: 40px;
+        min-height: 0%;
+    }
 
-  .banner-button {
-    margin-bottom: 20px; 
-  }
+    .banner-button {
+        margin-bottom: 20px;
+    }
 }
