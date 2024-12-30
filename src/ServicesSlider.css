@@ -52,9 +52,9 @@
 }
 
 .service-icon {
-  max-width: 20%;
-  margin: 0 20px 20px 0; /* Add margin to the right for spacing */
-  align-self: flex-start; /* Align the icon to the left */
+  max-width: 30%;
+  margin: 0 10px 10px 0;
+  align-self: flex-start;
 }
 
 .service-title {

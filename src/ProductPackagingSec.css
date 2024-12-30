@@ -3,7 +3,9 @@
   padding: 20px 15px;
   background-color: #f9f9f9; /* Optional background color for the section */
 }
-
+.green-h2{
+  color: #36b37e;
+}
 /* Container */
 .custom-container {
   max-width: 1200px;
@@ -12,7 +14,7 @@
 
 /* Section Heading */
 .custom-section-heading {
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 700;
   color: #333;
   margin-bottom: 10px;
@@ -81,6 +83,8 @@
   color: #666;
   text-align: left;
   padding-left: 10px;
+  padding-right: 2px;
+
 }
 
 /* Responsive Grid Layout */

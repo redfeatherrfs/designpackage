@@ -9,12 +9,10 @@ const BannerSection = () => {
         <section className="banner-section row align-items-center">
           {/* Left side content */}
           <div className="col-lg-6 banner-content text-white">
-            <h1>Highest Quality Design<br />and Printing Services</h1>
+            <h1>Premier Design And<br /> Packaging Solutions</h1>
              
             <p>
-            Transform your brand with our top-tier design and printing services. 
-            With captivating visuals and flawless printing, we provide outstanding 
-            results that will make a memorable impact.
+            Make your brand stand out with visually stunning design and packaging service. Create enduring box experiences that strengthen your brand.
             </p>
             <button data-bs-toggle="modal" data-bs-target="#popupForm" className="banner-button">Request a Quote</button> 
             <button data-bs-toggle="modal" data-bs-target="#popupForm" className="banner-button-v2">Choose Packaging style</button>

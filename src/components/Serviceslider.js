@@ -16,52 +16,52 @@ const ServicesSlider = () => {
     const services = [
         {
           image: customserviceimage1,
-          title: "Logo Animation",
+          title: "Dedicated Support",
           description:
-            "Get clients with our logo animations. Our powerfully creative and unique animations will turn your logo into eye candy.",
+            "Enjoy dedicated expert support throughout your entire packaging journey.",
         },
         {
           image: customserviceimage2,
-          title: "2D Animation",
+          title: "End-to-end Solution",
           description:
-            "Translate your imagination into amazing 2D animations. Character animations and background designs are crafted for you by expert artists, providing you with rich visual and engaging content.",
+            "Experience a seamless end-to-end solution, from concept to delivery.",
         },
         {
           image: customserviceimage3,
-          title: "3D Animation",
+          title: "Custom Sizing",
           description:
-            "Bring lifelike 3D animations that enthrall your audience. From product visualization to cinematic sequences, our expert team does everything.",
+            "Benefit from custom sizing options tailored to your unique product needs.",
         },
         {
           image: customserviceimage4,
-          title: "Explainer Video",
+          title: "The Design Packaging Promise",
           description:
-            "Make your cumbersome concepts easy with our great explainer videos using simple and easy-to-understand visuals with short stories to clarify and educate your audience.",
+            "Design Packaging promises exceptional quality, on-time delivery, and guaranteed customer satisfaction.",
         },
-        {
-          image: customserviceimage5,
-          title: "Motion Graphics",
-          description:
-            "Add some dramatic effects to your videos with motion graphics services. Ranging from simple transitions to complex animations, our creative capacity knows no bounds.",
-        },
-        {
-          image: customserviceimage6,
-          title: "Whiteboard Animation",
-          description:
-            "Your message will be unforgettable with our whiteboard animations. We use illustrations drawn by hand and voiceovers to explain complex material in a simple, engaging manner.",
-        },
-        {
-          image: customserviceimage7,
-          title: "3D Architecture Animation",
-          description:
-            "You can now have your great design come alive through our architectural animations. We can visualize practically anything from buildings to interiors and landscapes.",
-        },
-        {
-          image: customserviceimage8,
-          title: "Cartoon Animation",
-          description:
-            "Enjoy and enlighten your audiences with our cartoon animations. Our team will create animated cartoons that entertain, soothe the heart, and educate.",
-        }
+        // {
+        //   image: customserviceimage5,
+        //   title: "Motion Graphics",
+        //   description:
+        //     "Add some dramatic effects to your videos with motion graphics services. Ranging from simple transitions to complex animations, our creative capacity knows no bounds.",
+        // },
+        // {
+        //   image: customserviceimage6,
+        //   title: "Whiteboard Animation",
+        //   description:
+        //     "Your message will be unforgettable with our whiteboard animations. We use illustrations drawn by hand and voiceovers to explain complex material in a simple, engaging manner.",
+        // },
+        // {
+        //   image: customserviceimage7,
+        //   title: "3D Architecture Animation",
+        //   description:
+        //     "You can now have your great design come alive through our architectural animations. We can visualize practically anything from buildings to interiors and landscapes.",
+        // },
+        // {
+        //   image: customserviceimage8,
+        //   title: "Cartoon Animation",
+        //   description:
+        //     "Enjoy and enlighten your audiences with our cartoon animations. Our team will create animated cartoons that entertain, soothe the heart, and educate.",
+        // }
     ];
 
     const settings = {
@@ -105,10 +105,10 @@ const ServicesSlider = () => {
       <section id="servicesslider" className="servicesslider">
         <div className="container">
           <h2 className="choose-service-heading font-weight-bold">
-            We are your best solution for <span className="lightblue-h2">Product Packaging</span>
+          Packaging that<span className="lightblue-h2"> Makes an Impact</span>
           </h2>
           <p className="choose-service-description">
-            As a premium video production company, we offer a wide range of services, including
+          Experience the power of impactful packaging that promotes your brand identity, drives sales, and leaves a lasting impression.
           </p>
           <Slider {...settings}>
             {services.map((service, index) => (

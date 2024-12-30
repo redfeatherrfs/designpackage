@@ -9,10 +9,41 @@ import ShopPackagingSec from '../components/ShopPackagingSec';
 import DoubleImage from '../components/DoubleImage';
 import PakFactoryDifference from '../components/PakFactoryDifference';
 import ServicesSection from '../components/ServicesSection';
+import FAQSection from '../components/faqs';
+import QualityPackaging from '../components/QualityPackaging';
 
 
 
 const Home = () => {
+
+    
+// ******************************** Start FAQ Section ******************************
+const faqData = [
+    {
+      question: "What do packaging design services entail?",
+      answer: "Packaging design services refer to the development of beautiful and useful containers that protect products, communicate brand identity, attract consumers, and provide necessary information about the product. Art and science around how the packaging can be made to effectively serve those purposes."
+    },
+    {
+      question: "What is the role of a packaging designer?",
+      answer: "That is the responsibility of a packaging designer. It involves the entire course of design research on the product and the target audience to initial concepts, structural designs, graphics, prototypes, and production input."
+    },
+    {
+      question: "How much does a packaging designer charge?",
+      answer: "The packaging design service ranges from one designer to another, depending on the project, the experience of the designer, the time of the project, and the location of the designer. The prices could range from hundreds to thousands of dollars."
+    },
+    {
+      question: "How can I get a packaging designer?",
+      answer: "There are several ways to connect with a qualified packaging designer, including using online venues such as Behance and Dribble, going through a design agency, a referral from your network, or connecting with designers from local design schools."
+    },
+    {
+      question: "How long does it take to complete a packaging design?",
+      answer: "The timeline for a packaging design project will vary greatly depending on its complexity. Such a project could take a few weeks to complete, while a more sophisticated one could take many months or even longer."
+    }
+  ];
+  
+  
+  // ******************************** End FAQ Section ******************************
+  
     return (
         <>
                    <HeaderSection/>
@@ -24,6 +55,8 @@ const Home = () => {
                    <DoubleImage />
                    <PakFactoryDifference />
                    <ServicesSection/>
+                   <QualityPackaging/>
+                   <FAQSection faqData={faqData} />
 
 
 
