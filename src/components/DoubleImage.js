@@ -9,20 +9,20 @@ const DoubleImage = () => {
     {
       heading: (
         <>
-          Go green with sustainably <br /> responsible packaging
+          Packaging in an eco-friendly fashion is to limit the harm to our environment in terms of waste and conservation of resources.
         </>
       ), // Using JSX to handle <br />
-      subheading: "ECO-FRIENDLY PACKAGING", // Subheading for the first service
+      subheading: "Reduced Environmental Impact", // Subheading for the first service
       image: service1,
       buttonText: "Browse products", // Dynamic button text
     },
     {
       heading: (
         <>
-          Design Packaging’s mission <br /> towards a greener future
+          Adopting green packaging proportionately enhances brand image because it signifies a commitment to sustainability and appeals to environmentally aware consumers.
         </>
       ), // Using JSX to handle <br />
-      subheading: "SUSTAINABILITY EFFORTS", // Subheading for the second service
+      subheading: "Enhances Brand Image", // Subheading for the second service
       image: service2,
       buttonText: "Learn how we do it", // Dynamic button text
     },

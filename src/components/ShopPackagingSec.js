@@ -15,29 +15,29 @@ import CardInserts from '../images/Home/apparel-packaging-solution.webp.png';
 // Features data
 const features = [
   {
-    title: 'Tin Containers',
+    title: 'Apparel & Fashion',
     image: TinContainers,
-    description: 'Durable and stylish tin containers perfect for secure packaging and storage.',
+    description: 'Visually appealing, protective packaging for luxury unboxing.',
   },
   {
-    title: 'POP Displays',
+    title: 'Candle Packaging',
     image: PopDisplays,
-    description: 'Eye-catching point-of-purchase displays to enhance product visibility.',
+    description: 'Functional and aesthetic, using glass, tin, and sustainable materials.',
   },
   {
-    title: 'Stickers and Labels',
+    title: 'Bakery & Cake Packaging',
     image: StickersAndLabels,
-    description: 'High-quality stickers and labels for branding and product information.',
+    description: 'Sturdy, and visually appealing for transporting delicate goods.',
   },
   {
-    title: 'Tissue Paper and Liners',
+    title: 'Chocolate Packaging',
     image: TissuePaperAndLiners,
-    description: 'Soft and elegant tissue paper and liners for premium packaging solutions.',
+    description: 'Eye-catching, and protective, using foil, boxes, and sustainable materials.',
   },
   {
-    title: 'Packing Tape',
+    title: 'Pharmaceutical Packaging',
     image: PackingTape,
-    description: 'Reliable packing tape for secure and professional packaging.',
+    description: 'Safe, tamper-evident, child-resistant, and withstands various conditions.',
   },
   {
     title: 'Card Inserts',

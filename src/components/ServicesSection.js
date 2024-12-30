@@ -16,10 +16,10 @@ const App = () => {
 
   const content = {
     tab1: [
-      { title: "Packaging Audit", icon: <FaBox /> },
-      { title: "Packaging Strategy", icon: <FaPaintBrush /> },
-      { title: "Cost Optimization", icon: <FaWrench /> },
-      { title: "Supply Chain Optimization", icon: <FaShippingFast /> },
+      { title: "Brand Identity Design", icon: <FaBox /> },
+      { title: "Digital Design Services", icon: <FaPaintBrush /> },
+      { title: "Packaging Design & Development", icon: <FaWrench /> },
+      { title: "Illustration & Character Design", icon: <FaShippingFast /> },
     ],
     tab2: [
       { title: "Design Concept", icon: <FaPaintBrush /> },
@@ -57,11 +57,9 @@ const App = () => {
     <div className="services-section">
         <div className="container">
 
-      <h2>Services that meet your packaging needs</h2>
+      <h2>Design and Packaging Service Company</h2>
       <p>
-        Our <strong>360 Design Packaging approach</strong> delivers all the services you need to
-        create the best packaging<br/> solutions your products and business need in
-        order to achieve <strong>total packaging success.</strong>
+        As a leading Design and Packaging Service Company, we offer a comprehensive range of services to help businesses elevate their brands and optimize their products.
       </p>
       
       {/* Tabs */}

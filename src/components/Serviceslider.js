@@ -16,27 +16,27 @@ const ServicesSlider = () => {
     const services = [
         {
           image: customserviceimage1,
-          title: "Logo Animation",
+          title: "Dedicated Support",
           description:
-            "Get clients with our logo animations. Our powerfully creative and unique animations will turn your logo into eye candy.",
+            "Enjoy dedicated expert support throughout your entire packaging journey.",
         },
         {
           image: customserviceimage2,
-          title: "2D Animation",
+          title: "End-to-end Solution",
           description:
-            "Translate your imagination into amazing 2D animations. Character animations and background designs are crafted for you by expert artists, providing you with rich visual and engaging content.",
+            "Experience a seamless end-to-end solution, from concept to delivery.",
         },
         {
           image: customserviceimage3,
-          title: "3D Animation",
+          title: "Custom Sizing",
           description:
-            "Bring lifelike 3D animations that enthrall your audience. From product visualization to cinematic sequences, our expert team does everything.",
+            "Benefit from custom sizing options tailored to your unique product needs.",
         },
         {
           image: customserviceimage4,
-          title: "Explainer Video",
+          title: "The Design Packaging Promise",
           description:
-            "Make your cumbersome concepts easy with our great explainer videos using simple and easy-to-understand visuals with short stories to clarify and educate your audience.",
+            "Design Packaging promises exceptional quality, on-time delivery, and guaranteed customer satisfaction.",
         },
         {
           image: customserviceimage5,
