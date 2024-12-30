@@ -1,6 +1,5 @@
 /* privacypolicy.css */
 .privacy-policy-container {
-  font-family: Arial, sans-serif;
   color: #333;
   padding: 20px;
 }
@@ -11,7 +10,7 @@
 
 .privacy-policy-title {
   color: #000000;
-  font-size: 1.8em;
+  font-size: 20px;
   margin-top: 1.2em;
   border-bottom: 2px solid #000000;
   padding-bottom: 0.3em;
@@ -19,12 +18,12 @@
 
 .privacy-policy-subtitle {
   color: #000000;
-  font-size: 1.4em;
+  font-size: 18px;
   margin-top: 1em;
 }
 
 .privacy-policy-text {
-  font-size: 1em;
+  font-size: 16px;
   line-height: 1.6;
   margin-bottom: 1em;
 }

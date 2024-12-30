@@ -88,10 +88,10 @@ const Home = () => {
             <HeaderSection />
             <BannerSec
                 bgImg={bannerimg}
-                heading={(<>Highest Quality Design<br />and Printing Services</>)}
-                description="Transform your brand with our top-tier design and printing services.
-                            With captivating visuals and flawless printing, we provide outstanding
-                            results that will make a memorable impact."
+                heading={(<>Premier Design And<br />Packaging Solutions</>)}
+                description="Make your brand stand out with visually stunning design 
+                and packaging service. Create enduring box experiences that strengthen 
+                your brand."
                 textColor='white'
             />
             <LogoSection />

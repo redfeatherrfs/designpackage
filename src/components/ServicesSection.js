@@ -12,67 +12,104 @@ const App = () => {
   const [activeTab, setActiveTab] = useState("tab1");
 
   const tabs = [
-    { id: "tab1", label: "Consultation" },
-    { id: "tab2", label: "Design" },
-    { id: "tab3", label: "Prototype" },
-    { id: "tab4", label: "Production" },
-    { id: "tab5", label: "Logistic" },
-    { id: "tab6", label: "Optimize" },
+    { id: "tab1", label: "Brand Identity Design" },
+    { id: "tab2", label: "Digital Design Services" },
+    { id: "tab3", label: "Packaging Design & Development" },
+    { id: "tab4", label: "Illustration & Character Design" },
+   
   ];
 
   const content = {
     tab1: [
       { 
-        title: "Brand Identity Design", 
+        title: "Comprehensive Brand Strategy", 
         icon: Brand, 
-        description: "This comprises everything from logo design to character and mascot creation to illustration and stationery design in visual brand communication."
+        description: "Develop a unique brand story, mission, vision, and values that resonate with your target audience."
       },
       { 
-        title: "Digital Design Services", 
+        title: "Visual Identity Guidelines", 
         icon: Digital, 
-        description: "Such activities include web designs, images designed specifically for Amazon product photography, and print designs for marketing materials like brochures and flyers."
+        description: "Create a consistent brand look and feel across all platforms, including logo design, color palettes, typography, and imagery."
       },
       { 
-        title: "Packaging Design & Development", 
+        title: "Brand Application", 
         icon: Packaging,
-        description: "The focus here will be on designing and creating effective packaging solutions including structural design, graphic design for packaging, and selection of suitable materials."
+        description: "Guide the implementation of your brand identity across various touchpoints such as websites, social media, marketing materials, and merchandise."
       },
       { 
         title: "Illustration & Character Design", 
         icon: Character, 
-        description: "This focuses on creating unique and catchy visual pieces-including illustrations, characters, and mascots-that can be used across various marketing and branding materials."
+        description: "Continuously monitor and adapt your brand identity to stay relevant and competitive in the ever-changing market."
       },
     ],
     tab2: [
-      { title: "Design Concept", icon: "path/to/your/design-concept-icon.png" },
-      { title: "3D Modeling", icon: "path/to/your/3d-modeling-icon.png" },
-      { title: "Graphic Design", icon: "path/to/your/graphic-design-icon.png" },
-      { title: "Brand Identity", icon: "path/to/your/brand-identity-icon.png" },
+      { 
+        title: "User-Centered Design", 
+        icon: "path/to/your/design-concept-icon.png", 
+        description: "Focus on creating intuitive and engaging user experiences for websites, mobile apps, and other digital platforms."
+      },
+      { 
+        title: "Responsive Design", 
+        icon: "path/to/your/3d-modeling-icon.png", 
+        description: "Ensure seamless functionality and visual appeal across all devices, from desktops to smartphones and tablets."
+      },
+      { 
+        title: "Data-Driven Design", 
+        icon: "path/to/your/graphic-design-icon.png", 
+        description: "Utilize data and analytics to understand user behavior and make informed design decisions that drive conversions and engagement."
+      },
+      { 
+        title: "Accessibility", 
+        icon: "path/to/your/brand-identity-icon.png", 
+        description: "Design inclusive digital experiences that are accessible to users with disabilities, adhering to accessibility standards and guidelines."
+      },
     ],
     tab3: [
-      { title: "Prototyping Techniques", icon: "path/to/your/prototyping-icon.png" },
-      { title: "Material Testing", icon: "path/to/your/material-testing-icon.png" },
-      { title: "Iterative Designs", icon: "path/to/your/iterative-designs-icon.png" },
-      { title: "Proof of Concept", icon: "path/to/your/proof-of-concept-icon.png" },
+      { 
+        title: "Strategic Packaging", 
+        icon: "path/to/your/prototyping-icon.png", 
+        description: "Design packaging that effectively communicates brand values, product information, and target audience appeal."
+      },
+      { 
+        title: "Sustainable Packaging", 
+        icon: "path/to/your/material-testing-icon.png", 
+        description: "Explore eco-friendly materials and packaging solutions to minimize environmental impact."
+      },
+      { 
+        title: "Brand Consistency", 
+        icon: "path/to/your/iterative-designs-icon.png", 
+        description: "Ensure packaging design aligns seamlessly with the overall brand identity and visual language."
+      },
+      { 
+        title: "Shelf Appeal", 
+        icon: "path/to/your/proof-of-concept-icon.png", 
+        description: "Create visually striking packaging that stands out on store shelves and attracts consumer attention."
+      },
     ],
     tab4: [
-      { title: "Manufacturing Process", icon: "path/to/your/manufacturing-icon.png" },
-      { title: "Quality Control", icon: "path/to/your/quality-control-icon.png" },
-      { title: "Mass Production", icon: "path/to/your/mass-production-icon.png" },
-      { title: "Efficiency Analysis", icon: "path/to/your/efficiency-analysis-icon.png" },
+      { 
+        title: "Storytelling through Visuals", 
+        icon: "path/to/your/manufacturing-icon.png", 
+        description: "Create compelling illustrations and characters that effectively communicate narratives, emotions, and brand messages."
+      },
+      { 
+        title: "Unique and Memorable Styles", 
+        icon: "path/to/your/quality-control-icon.png", 
+        description: "Develop distinctive illustration and character styles that reflect the brand's personality and resonate with the target audience."
+      },
+      { 
+        title: "Versatility and Adaptability", 
+        icon: "path/to/your/mass-production-icon.png", 
+        description: "Create illustrations and characters that can be used across various platforms and applications, from marketing materials to digital products."
+      },
+      { 
+        title: "Concept Development", 
+        icon: "path/to/your/efficiency-analysis-icon.png", 
+        description: "Collaborate with clients to develop original and creative concepts for illustrations and characters that bring their ideas to life."
+      },
     ],
-    tab5: [
-      { title: "Logistics Planning", icon: "path/to/your/logistics-planning-icon.png" },
-      { title: "Warehousing", icon: "path/to/your/warehousing-icon.png" },
-      { title: "Inventory Management", icon: "path/to/your/inventory-management-icon.png" },
-      { title: "Shipping Optimization", icon: "path/to/your/shipping-optimization-icon.png" },
-    ],
-    tab6: [
-      { title: "Process Refinement", icon: "path/to/your/process-refinement-icon.png" },
-      { title: "Resource Allocation", icon: "path/to/your/resource-allocation-icon.png" },
-      { title: "Sustainability Efforts", icon: "path/to/your/sustainability-efforts-icon.png" },
-      { title: "Efficiency Upgrades", icon: "path/to/your/efficiency-upgrades-icon.png" },
-    ],
+  
+  
   };
 
   return (

@@ -28,8 +28,9 @@
   border: none;
   padding: 10px 15px; /* Padding को थोड़ा बढ़ाया गया */
   cursor: pointer;
-  font-size: 14px; /* Font size mobile view के लिए थोड़ा छोटा */
+  font-size: 16px; /* Font size mobile view के लिए थोड़ा छोटा */
   color: #000;
+  font-weight: 700;
   text-align: center;
   white-space: nowrap; /* Text को wrap होने से रोकता है */
   overflow: hidden; /* Text overflow को छिपाता है */

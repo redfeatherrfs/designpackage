@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import HeaderSection from '../components/Header';
 import Privacypolicy from '../components/PrivacyPolicy';
 import { Helmet } from 'react-helmet';
+import Footer from '../components/Footer';
 
 
 const About = () => {
@@ -16,6 +17,8 @@ const About = () => {
 
             <HeaderSection />
             <Privacypolicy />
+            <Footer />
+
         </div>
     );
 };
