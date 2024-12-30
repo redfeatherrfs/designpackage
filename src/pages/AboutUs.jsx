@@ -15,6 +15,7 @@ import endlessResultsPointsImg4 from '../images/About Us/global-supply-chain.png
 import HeaderSection from '../components/Header';
 import BannerSec from '../components/BannerSection';
 import Footer from '../components/Footer';
+import { Helmet } from 'react-helmet'
 
 const About = () => {
 
@@ -123,6 +124,13 @@ const About = () => {
 
     return (
         <div className="about-us-page">
+            <Helmet>
+                <title>About Design Packaging</title>
+                <meta name="description" content="At Design Packaging, we offer a smooth and attentive design and packaging process at an affordable price. Read more about us and contact us today!" />
+                <link rel="canonical" href="https://dsgnpackaging.com/about-us" />
+            </Helmet>
+
+
             <HeaderSection />
 
             <BannerSec
@@ -196,7 +204,7 @@ const About = () => {
 
                     <h2 className="text-center ff-inter fw-bold my-5">See results up to...</h2>
 
-                    <div className="row g-5">
+                    <div className="row">
                         {resultsPoints.map((point, index) => (
                             <div className="col-md-6 col-lg-3" key={index}>
                                 <div className="text-center">
@@ -211,7 +219,7 @@ const About = () => {
             </section>
 
             {/* Endless results section */}
-            <div className="endless-results-section py-5">
+            <div className="endless-results-section pt-5">
                 <div className="container">
                     <div className="text-center">
                         <h5 className="sub-heading">GENERATE REAL RESULTS</h5>
@@ -224,38 +232,23 @@ const About = () => {
                     {endlessResultsPoints.map((point, index) => (
                         <div className="mt-5" key={index}>
                             <div className="row">
-                                {index % 2 === 0 ? (
-                                    <>
-                                        <div className="col-md-6">
+                                <div className={`order-2 order-md-${index % 2 === 0 ? 1 : 2} col-md-6`}>
+                                    <div className="d-flex h-100 align-items-center">
+                                        <div>
                                             <img src={point.img} alt={point.title} className='img-fluid' />
                                         </div>
-                                        <div className="col-md-6">
-                                            <div className="d-flex h-100 align-items-center">
-                                                <div>
-                                                    <h2 className="ff-inter fw-bold">{point.title}</h2>
+                                    </div>
+                                </div>
 
-                                                    <p className="ff-arial">{point.description}</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </>
+                                <div className={`order-1 order-md-${index % 2 === 0 ? 2 : 1} col-md-6`}>
+                                    <div className="d-flex h-100 align-items-center">
+                                        <div>
+                                            <h2 className="ff-inter fw-bold">{point.title}</h2>
 
-                                ) : (
-                                    <>
-                                        <div className="col-md-6">
-                                            <div className="d-flex h-100 align-items-center">
-                                                <div>
-                                                    <h2 className="ff-inter fw-bold">{point.title}</h2>
-
-                                                    <p className="ff-arial">{point.description}</p>
-                                                </div>
-                                            </div>
+                                            <p className="ff-arial">{point.description}</p>
                                         </div>
-                                        <div className="col-md-6">
-                                            <img src={point.img} alt={point.title} className='img-fluid' />
-                                        </div>
-                                    </>
-                                )}
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     ))}

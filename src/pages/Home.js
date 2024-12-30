@@ -13,6 +13,7 @@ import PakFactoryDifference from '../components/PakFactoryDifference';
 import ServicesSection from '../components/ServicesSection';
 import FAQSection from '../components/faqs';
 import QualityPackaging from '../components/QualityPackaging';
+import { Helmet } from 'react-helmet';
 import PackagingSuccess from '../components/PackagingSuccess';
 import packagingImage1 from '../images/icon-save-cost.svg fill.png'; 
 import packagingImage2 from '../images/icon-reliability.svg.png'; 
@@ -82,6 +83,12 @@ const Home = () => {
 
     return (
         <>
+            <Helmet>
+                <title>Affordable Design and Packaging Service | Design Packaging</title>
+                <meta name="description" content="Design Packaging offers premier design and packaging solutions. Unlimited concepts and revisions. 17 years of experience. 100% satisfaction guaranteed." />
+                <link rel="canonical" href="https://dsgnpackaging.com" />
+            </Helmet>
+
             <HeaderSection />
             <BannerSec
                 bgImg={bannerimg}
