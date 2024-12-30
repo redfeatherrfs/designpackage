@@ -16,7 +16,7 @@ const Footer = () => {
 
                         <p className="ff-arial mt-3">Get in touch with our product specialist now</p>
 
-                        <button className="btn custom-btn-primary ff-inter">Get Started</button>
+                        <button className="unique-section-button">Get Started</button>
                     </div>
                 </div>
             </section>

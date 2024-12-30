@@ -1,0 +1,146 @@
+/* General styles for the popup form */
+.popupform1-modal {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popupform1-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9998;
+}
+
+/* Modal content */
+.modal-content {
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.modal-header {
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 15px;
+}
+
+.modal-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #010935;
+}
+
+.btn-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #010935;
+}
+
+/* Form fields */
+.form-label {
+  font-weight: 600;
+  color: #010935;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.form-control:focus {
+  border-color: #646bd9;
+  box-shadow: 0 0 5px rgba(100, 107, 217, 0.7);
+}
+
+.invalid-feedback {
+  color: red;
+  font-size: 12px;
+}
+
+textarea.form-control {
+  resize: vertical;
+}
+
+button[type='submit'] {
+  background-color: #646bd9;
+  border: none;
+  color: white;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type='submit']:hover {
+  background-color: #545cb0;
+}
+
+button[type='submit']:disabled {
+  background-color: #a1a8db;
+  cursor: not-allowed;
+}
+
+/* Loading spinner styles */
+.spinner-border {
+  margin-right: 8px;
+}
+
+.d-grid {
+  display: grid;
+  place-items: center;
+}
+
+/* Input icons */
+.input-icon {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.input-icon .icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #646bd9;
+}
+
+.input-icon input,
+.input-icon textarea {
+  padding-left: 40px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .modal-dialog {
+      max-width: 90%;
+  }
+}
+
+@media (max-width: 576px) {
+  .modal-title {
+      font-size: 20px;
+  }
+
+  .form-control {
+      padding: 10px;
+      font-size: 12px;
+  }
+
+  button[type='submit'] {
+      padding: 10px 18px;
+  }
+}
