@@ -36,7 +36,7 @@ const ProductPackagingSec = () => {
 
           {/* Right Column with Button */}
           <div className="col-4 d-flex align-items-center justify-content-end">
-            <button className="custom-section-button">Browse full catalog</button>
+          <button data-bs-toggle="modal" data-bs-target="#popupForm" className="custom-section-button">Browse full catalog</button>
           </div>
         </div>
       </div>
@@ -194,7 +194,7 @@ const ProductPackagingSec = () => {
             <div className="custom-image-box-vv text-center">
               {/* <img src={Article11} className="custom-img-fluid" alt="Image 3" /> */}
               <h4 className="custom-image-heading-vv">Looking for something else? We can help.</h4>
-              <button className="custom-section-button-vv">Request a custom quote</button>
+              <button data-bs-toggle="modal" data-bs-target="#popupForm" className="custom-section-button-vv">Request a custom quote</button>
             </div>
           </div>
 

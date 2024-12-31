@@ -1,0 +1,40 @@
+.artwork-design-section {
+  background: url("./images/Services/Background.png") no-repeat center center;
+  background-size: cover;
+}
+
+
+.artwork-text {
+  background-color: rgba(255, 255, 255, 0.9); /* Add slight transparency for the background */
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.artwork-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.artwork-description {
+  font-size: 1rem;
+  color: #555;
+  text-align: justify;
+}
+@media (max-width: 768px) {
+  .artwork-design-section {
+    padding: 20px 0;
+  }
+
+  .artwork-text {
+    padding: 15px;
+  }
+
+  .artwork-title {
+    font-size: 1.5rem;
+  }
+
+  .artwork-description {
+    font-size: 1rem;
+  }
+}

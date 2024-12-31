@@ -1,0 +1,34 @@
+.thank-you-section {
+  background: #36b37e;
+  padding: 20px;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.thank-you-heading {
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  font-weight: 700 !important;
+  margin-bottom: 10px;
+}
+
+.thank-you-subtext {
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.return-home-btn {
+  font-family: 'Poppins', sans-serif;
+  background-color: #105551;
+  border-color:  #105551;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+.return-home-btn:hover {
+  background-color:  #105551;
+  border-color:  #105551;
+}

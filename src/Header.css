@@ -19,6 +19,12 @@ header {
 .navbar-nav {
   justify-content: center;  /* Centers the navbar items */
   flex: 1;  /* Ensures nav items take up available space */
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 15px;  /* Adds space between navbar items */
 }
 
 .navbar-nav .nav-item .nav-link {
@@ -56,6 +62,10 @@ header {
     justify-content: flex-start;  /* Align items to the top */
   }
 
+  .navbar-nav .nav-item {
+    margin-bottom: 15px;  /* Adds space between items in mobile view */
+  }
+
   .contact-info {
     margin-top: 20px;
   }
@@ -64,11 +74,34 @@ header {
     font-size: 24px;
   }
 }
+
 @media (max-width: 1335px) {
   .contact-info {
     color: #fff; /* Changes text color to white when screen width is less than 1335px */
   }
 }
+
+/* Custom CSS for navbar on mobile view */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    padding: 10px;
+    position: absolute;
+    top: -100%;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: #000000c2; /* Adjust this to match your navbar background */
+  }
+
+  .navbar-toggler.collapsed + .navbar-collapse {
+    top: 60px; /* Adjust based on your navbar height */
+  }
+
+  .navbar-collapse.show {
+    top: 60px; /* Adjust based on your navbar height */
+  }
+}
+
 
 
 /* Style for Web Scrollbar */
@@ -78,7 +111,7 @@ header {
 }
 
 ::-webkit-scrollbar-thumb {
-  background-color: #105551; /* Scrollbar thumb color */
+  background-color: #215E89; /* Scrollbar thumb color */
   border-radius: 10px; /* Rounded corners */
   border: 3px solid #fff; /* Optional: Adds a white border around the thumb for separation */
 }
@@ -94,5 +127,5 @@ header {
 }
 
 ::-webkit-scrollbar-thumb:active {
-  background-color: #105551; /* Darker color when scrollbar is in use */
+  background-color: #215E89; /* Darker color when scrollbar is in use */
 }

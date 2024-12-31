@@ -9,17 +9,17 @@ import footerBgImg from '../images/footer-bg.png'
 const Footer = () => {
     return (
         <>
-            <section className="pre-footer-section my-4 my-md-5">
+            {/* <section className="pre-footer-section my-4 my-md-5">
                 <div className="container">
                     <div className="text-center">
                         <h2 className="ff-inter fw-semibold">Start your packaging journey with Design Packaging</h2>
 
                         <p className="ff-arial mt-3">Get in touch with our product specialist now</p>
 
-                        <button className="unique-section-button">Get Started</button>
+                        <button data-bs-toggle="modal" data-bs-target="#popupForm" className="unique-section-button">Get Started</button>
                     </div>
                 </div>
-            </section>
+            </section> */}
 
             <footer className="footer-section">
                 <div className="container">
@@ -56,7 +56,7 @@ const Footer = () => {
                                     </div>
                                 </div>
 
-                                <div className="col-md-7 col-lg-6 col-xl-5 mt-4 mt-md-0">
+                                {/* <div className="col-md-7 col-lg-6 col-xl-5 mt-4 mt-md-0">
                                     <p className="gray-font ff-arial">Sign up for exclusive offers and updates!</p>
 
                                     <form method='POST'>
@@ -76,14 +76,14 @@ const Footer = () => {
                                             </div>
                                         </div>
                                     </form>
-                                </div>
+                                </div> */}
                             </div>
                         </div>
                     </div>
 
                     <div className="second-row">
                         <div className="row justify-content-centera">
-                            <div className="col-md-4 col-lg">
+                            {/* <div className="col-md-4 col-lg">
                                 <h5 className='text-white ff-inter'>Solutions</h5>
 
                                 <div className="ff-arial">
@@ -94,18 +94,18 @@ const Footer = () => {
                                     <div className='mb-2'><Link className='gray-font text-decoration-none'>Turnkey Folding Carton</Link></div>
                                     <div className='mb-2'><Link className='gray-font text-decoration-none'>Digital Corrugated</Link></div>
                                 </div>
-                            </div>
+                            </div> */}
 
                             <div className="col-md-4 mt-3 mt-md-0 col-lg">
                                 <h5 className='text-white ff-inter'>Company</h5>
 
                                 <div className="ff-arial">
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Why Design Packaging</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>About Us</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Contact Us</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Request a quote</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Hours & Locations</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Careers</Link></div>
+                                    <div className='mb-2'><Link to="/services"  className='gray-font text-decoration-none'>Services</Link></div>
+                                    <div className='mb-2'><Link to="/about-us" className='gray-font text-decoration-none'>About Us</Link></div>
+                                    <div className='mb-2'><Link to="/contact-us" className='gray-font text-decoration-none'>Contact Us</Link></div>
+                                    <div className='mb-2'> <Link to="#" className='gray-font text-decoration-none' data-bs-toggle="modal" data-bs-target="#popupForm"> Request a quote</Link></div>
+                                    {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Hours & Locations</Link></div>
+                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Careers</Link></div> */}
                                 </div>
                             </div>
 
@@ -113,12 +113,12 @@ const Footer = () => {
                                 <h5 className='text-white ff-inter'>Resources</h5>
 
                                 <div className="ff-arial">
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Blog</Link></div>
+                                    {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Blog</Link></div> */}
                                     <div className='mb-2'><Link className='gray-font text-decoration-none'>Help Center & FAQ</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Artwork Guidelines</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Terms & Conditions</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Privacy Policy</Link></div>
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Sitemap</Link></div>
+                                    {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Artwork Guidelines</Link></div> */}
+                                    <div className='mb-2'><Link to="/terms-and-conditions" className='gray-font text-decoration-none'>Terms & Conditions</Link></div>
+                                    <div className='mb-2'><Link to="/privacy-policy" className='gray-font text-decoration-none'>Privacy Policy</Link></div>
+                                    {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Sitemap</Link></div> */}
                                 </div>
                             </div>
 

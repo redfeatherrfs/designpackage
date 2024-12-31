@@ -15,6 +15,7 @@ import { FaEnvelope, FaFacebookF, FaInstagram, FaLinkedin, FaMapMarkerAlt, FaPho
 import { useState } from 'react';
 import Swal from 'sweetalert2';
 import { Helmet } from 'react-helmet';
+import PopupForm1 from '../components/PopupForm';
 
 
 
@@ -200,6 +201,8 @@ const ContactUs = () => {
             <FAQSection faqData={faqData} />
 
             <Footer />
+            <PopupForm1/>
+
         </div>
     )
 }

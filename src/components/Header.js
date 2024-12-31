@@ -13,12 +13,7 @@ const Header = () => {
 
     useEffect(() => {
         setColor(location.pathname === '/' ? 'white' : 'black');
-    }, [location])
-
-    // Toggle menu visibility
-    const toggleMenu = () => {
-        setIsMenuOpen(!isMenuOpen);
-    };
+    }, [location]);
 
     // Detect scroll for sticky header
     useEffect(() => {
@@ -58,89 +53,42 @@ const Header = () => {
                     </button>
                     <div className="collapse navbar-collapse" id="navbarNav">
                         <ul className="navbar-nav me-auto mb-2 mb-lg-0">
-                            <li className="nav-item dropdown">
-                                <a
-                                    className="nav-link dropdown-toggle"
-                                    href="#"
-                                    id="productsDropdown"
-                                    role="button"
-                                    data-bs-toggle="dropdown"
-                                    aria-expanded="false"
+                            <li className="nav-item">
+                                <Link
+                                    className="nav-link"
+                                    to="/"
                                     style={{ color, fontWeight: 500 }}
                                 >
-                                    Products
-                                </a>
-                                <ul className="dropdown-menu" aria-labelledby="productsDropdown">
-                                    <li>
-                                        <a className="dropdown-item" href="#">
-                                            Product 1
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className="dropdown-item" href="#">
-                                            Product 2
-                                        </a>
-                                    </li>
-                                </ul>
+                                    Home
+                                </Link>
                             </li>
-                            <li className="nav-item dropdown">
-                                <a
-                                    className="nav-link dropdown-toggle"
-                                    href="#"
-                                    id="industriesDropdown"
-                                    role="button"
-                                    data-bs-toggle="dropdown"
-                                    aria-expanded="false"
+                            <li className="nav-item">
+                                <Link
+                                    className="nav-link"
+                                    to="/about-us"
                                     style={{ color, fontWeight: 500 }}
                                 >
-                                    Industries
-                                </a>
-                                <ul className="dropdown-menu" aria-labelledby="industriesDropdown">
-                                    <li>
-                                        <a className="dropdown-item" href="#">
-                                            Industry 1
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className="dropdown-item" href="#">
-                                            Industry 2
-                                        </a>
-                                    </li>
-                                </ul>
+                                    About Us
+                                </Link>
                             </li>
-                            <li className="nav-item dropdown">
-                                <a
-                                    className="nav-link dropdown-toggle"
-                                    href="#"
-                                    id="servicesDropdown"
-                                    role="button"
-                                    data-bs-toggle="dropdown"
-                                    aria-expanded="false"
+                           
+                            <li className="nav-item">
+                                <Link
+                                    className="nav-link"
+                                    to="/services"
                                     style={{ color, fontWeight: 500 }}
                                 >
                                     Services
-                                </a>
-                                <ul className="dropdown-menu" aria-labelledby="servicesDropdown">
-                                    <li>
-                                        <a className="dropdown-item" href="#">
-                                            Service 1
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className="dropdown-item" href="#">
-                                            Service 2
-                                        </a>
-                                    </li>
-                                </ul>
+                                </Link>
                             </li>
                             <li className="nav-item">
-                                <a
+                                <Link
                                     className="nav-link"
-                                    href="#"
+                                    to="/contact-us"
                                     style={{ color, fontWeight: 500 }}
                                 >
-                                    Why Design Packaging
-                                </a>
+                                    Contact Us
+                                </Link>
                             </li>
                         </ul>
                         <div className="contact-info">

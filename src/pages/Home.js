@@ -21,6 +21,7 @@ import packagingImage3 from '../images/icon-sustainable.svg.png';
 import packagingImage4 from '../images/icon-reliability.svg.png'; 
 import UniqueSection from '../components/unique';
 import TestimonialsSection from '../components/TestimonialsSec';
+import FooterTopSec from '../components/FooterTop';
 
 import PopupForm1 from '../components/PopupForm';
 
@@ -110,6 +111,7 @@ const Home = () => {
             <UniqueSection/>
             <TestimonialsSection/>
             <FAQSection faqData={faqData} />
+            <FooterTopSec />
             <Footer />
 
             <PopupForm1/>

@@ -11,11 +11,13 @@ import endlessResultsPointsImg1 from '../images/About Us/packaging-consultation.
 import endlessResultsPointsImg2 from '../images/About Us/save-costs.png'
 import endlessResultsPointsImg3 from '../images/About Us/project-big-and-small.png'
 import endlessResultsPointsImg4 from '../images/About Us/global-supply-chain.png'
-
+import FooterTopSec from '../components/FooterTop';
+import PopupForm1 from '../components/PopupForm';
 import HeaderSection from '../components/Header';
 import BannerSec from '../components/BannerSection';
 import Footer from '../components/Footer';
 import { Helmet } from 'react-helmet'
+import LogoSection from '../components/logos';
 
 const About = () => {
 
@@ -138,6 +140,8 @@ const About = () => {
                 heading="Design Packaging Solutions"
                 description="One place to go for personalized packaging and design services that boost your brand identity and captivate your customers."
             />
+                        <LogoSection />
+
 
             {/* Designed for businesses section */}
             <section className="designed-for-businesses-section py-5">
@@ -255,8 +259,10 @@ const About = () => {
 
                 </div>
             </div>
-
+            <FooterTopSec />
             <Footer />
+            <PopupForm1/>
+
         </div>
     );
 };

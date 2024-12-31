@@ -51,7 +51,7 @@ const DoubleImage = () => {
                 <div className="service-content">
                   <h4 className="service-heading-vv">{service.heading}</h4> {/* Heading for each service */}
                   <h3 className="service-description-vv">{service.description}</h3> {/* Description for each service */}
-                  <button className="service-button-vv">{service.buttonText}</button> {/* Dynamic Button Text */}
+                  <button data-bs-toggle="modal" data-bs-target="#popupForm" className="service-button-vv">{service.buttonText}</button> {/* Dynamic Button Text */}
                 </div>
               </div>
             </div>

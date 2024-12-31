@@ -5,6 +5,7 @@ const Privacypolicy = () => {
   return (
     <div className="privacy-policy-container container py-4">
       <section className="privacy-policy-section">
+        
         <p className="privacy-policy-text">
           Design Packaging is the only authority that will govern the use of this website while placing orders with us. Hence, if you order from us using this site, these Terms and Conditions will become a valid governing contract between you and us. Before using this site, read these Terms and Conditions of Business carefully. Access to dsgnpackaging.com is proof of the acceptance of the Policy and Terms and Conditions below. "(Design Packaging Policies.") Continuing to use the dsgnpackaging.com site means agreeing to abide by the provisions of the Design Packaging Policies. If you disagree with these Design Packaging Policies, you should not access the dsgnpackaging.com site. Be aware that dsgnpackaging.com reserves the right to change the Design Packaging Policies, so you will need to check back occasionally.
         </p>
