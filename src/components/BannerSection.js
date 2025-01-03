@@ -1,8 +1,7 @@
 import React from 'react';
 import '../Banner Sec.css'; // Ensure to import the CSS file
 
-
-const BannerSection = ({ bgImg, heading, description, textColor = 'black' }) => {
+const BannerSection = ({ bgImg, heading, description, textColor = 'black', showPackagingButton = true }) => {
 
     return (
         <section className="how-it-works" style={{ backgroundImage: `url(${bgImg})` }}>
@@ -14,7 +13,11 @@ const BannerSection = ({ bgImg, heading, description, textColor = 'black' }) => 
 
                         <p style={{ color: textColor }}>{description}</p>
                         <button data-bs-toggle="modal" data-bs-target="#popupForm" className="banner-button">Request a Quote</button>
-                        <button data-bs-toggle="modal" data-bs-target="#popupForm" className="banner-button-v2">Choose Packaging style</button>
+                        
+                        {/* Conditionally render the "Choose Packaging style" button */}
+                        {showPackagingButton && (
+                            <button data-bs-toggle="modal" data-bs-target="#popupForm" className="banner-button-v2">Choose Packaging style</button>
+                        )}
                     </div>
                 </section>
             </div>

@@ -1,5 +1,6 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
+import { Link } from "react-router-dom"; // Importing Link from react-router-dom
 import "../DoubleImage.css"; // Custom styling
 import service1 from "../images/Home/Background+Shadow.png";
 import service2 from "../images/Home/Background+Shadow-1.png";
@@ -9,17 +10,19 @@ const DoubleImage = () => {
     {
       heading: (
         <>
-         Reduced Environmental Impact
+          Reduced Environmental Impact
         </>
       ), // Using JSX to handle <br />
-      description: " Packaging in an eco-friendly fashion is to limit the harm to our environment in terms of waste and conservation of resources.", // Description for the first service
+      description: "Packaging in an eco-friendly fashion is to limit the harm to our environment in terms of waste and conservation of resources.", // Description for the first service
       image: service1,
       buttonText: "Browse products", // Dynamic button text
+      link: "/services", // Add the link to the services page
     },
     {
       heading: (
         <>
-          Enhances Brand Image</>
+          Enhances Brand Image
+        </>
       ), // Using JSX to handle <br />
       description: "Adopting green packaging proportionately enhances brand image because it signifies a commitment to sustainability and appeals to environmentally aware consumers.", // Description for the second service
       image: service2,
@@ -51,7 +54,13 @@ const DoubleImage = () => {
                 <div className="service-content">
                   <h4 className="service-heading-vv">{service.heading}</h4> {/* Heading for each service */}
                   <h3 className="service-description-vv">{service.description}</h3> {/* Description for each service */}
-                  <button data-bs-toggle="modal" data-bs-target="#popupForm" className="service-button-vv">{service.buttonText}</button> {/* Dynamic Button Text */}
+                  {service.link ? (
+                    <Link to={service.link}>
+                      <button className="service-button-vv">{service.buttonText}</button> {/* Link without class */}
+                    </Link>
+                  ) : (
+                    <button data-bs-toggle="modal" data-bs-target="#popupForm" className="service-button-vv">{service.buttonText}</button> // Regular button
+                  )}
                 </div>
               </div>
             </div>

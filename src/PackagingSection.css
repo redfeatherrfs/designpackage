@@ -1,0 +1,76 @@
+.packagingSec-section {
+  background-image: url('images/Services/Background-1.png'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 100px 0;
+  color: white;
+}
+
+.main-heading h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.main-heading p {
+  font-size: 18px;
+  color: #dcdcdc;
+  margin-bottom: 40px;
+}
+
+.packagingSec-card {
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  align-items: center;
+}
+.packaging-card .icon img {
+  width: 75%; /* Adjust size as per your icon dimensions */
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.packagingSec-card h3 {
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 22px;
+  text-align: center; /* Ensure heading stays centered */
+}
+
+.packagingSec-card p {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.create-packagingSec {
+  background-color: #36b37e;
+  color: white;
+  padding: 10px 20px;
+  border: 1px solid #36b37e;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.create-packagingSec:hover {
+  background-color: #2e9d68;
+}
+
+@media (max-width: 768px) {
+  .packagingSec-card {
+    margin-bottom: 30px;
+  }
+
+  .main-heading h2 {
+    font-size: 28px;
+  }
+
+  .main-heading p {
+    font-size: 16px;
+  }
+}

@@ -94,7 +94,9 @@ const Header = () => {
                         <div className="contact-info">
                             <p className="m-0">Call us toll free:</p>
                             <p className="phone-number" style={{ fontSize: "24px", fontWeight: "bold" }}>
-                                1-888-622-2819
+                                <a href="tel:+15515543283" style={{ textDecoration: "none", color: "inherit" }}>
+                                    +1 (551) 554-3283
+                                </a>
                             </p>
                             <p className="m-0">
                                 Speak to our experts in 1 min
@@ -102,6 +104,8 @@ const Header = () => {
                                 9:30am - 6:30pm EST
                             </p>
                         </div>
+
+
                     </div>
                 </div>
             </nav>

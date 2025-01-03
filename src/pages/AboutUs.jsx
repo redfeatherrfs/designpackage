@@ -139,6 +139,8 @@ const About = () => {
                 bgImg={bannerImg}
                 heading="Design Packaging Solutions"
                 description="One place to go for personalized packaging and design services that boost your brand identity and captivate your customers."
+                showPackagingButton={false} 
+
             />
                         <LogoSection />
 
@@ -183,8 +185,7 @@ const About = () => {
             {/* Generate real results section */}
             <section className="generate-results-section py-5">
                 <div className="container">
-                    <h5 className="sub-heading">GENERATE REAL RESULTS</h5>
-
+                    {/* <h5 className="sub-heading">GENERATE REAL RESULTS</h5> */}
                     <h2 className="main-heading">Your Packaging Success: A Step-by-Step Approach</h2>
 
                     <p className='ff-arial'>Our approach encompasses a series of key steps, from in-depth consultation to understanding your unique needs to rigorous quality control throughout production. We guide you through each stage, ensuring seamless collaboration and delivering exceptional results that exceed your expectations. These steps are outlined below, providing a clear roadmap to your packaging success.</p>
@@ -226,7 +227,7 @@ const About = () => {
             <div className="endless-results-section pt-5">
                 <div className="container">
                     <div className="text-center">
-                        <h5 className="sub-heading">GENERATE REAL RESULTS</h5>
+                        {/* <h5 className="sub-heading">GENERATE REAL RESULTS</h5> */}
 
                         <h2 className="main-heading">Expert Guidance, Cost Optimization, and Global Reach</h2>
 

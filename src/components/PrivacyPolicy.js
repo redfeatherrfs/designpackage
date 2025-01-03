@@ -17,8 +17,10 @@ const Privacypolicy = () => {
         <h2 className="privacy-policy-title">Personal Information:</h2>
         <h3 className="privacy-policy-subtitle">Contact Information:</h3>
         <p className="privacy-policy-text privacy-policy-indent">Name, email address, phone number, mailing address.</p>
-        <h3 className="privacy-policy-subtitle">Financial Information:</h3>
+        <h3 className="privacy-policy-subtitle">Account Information:</h3>
         <p className="privacy-policy-text privacy-policy-indent">Username, password.</p>
+        <h3 className="privacy-policy-subtitle">Financial Information:</h3>
+        <p className="privacy-policy-text privacy-policy-indent">The billing address and credit card information (processed by secure third-party payment processors).</p>
         <h3 className="privacy-policy-subtitle">Project Information:</h3>
         <p className="privacy-policy-text privacy-policy-indent">Details about your design projects, including preferences, deadlines, and budgets.</p>
         <h3 className="privacy-policy-subtitle">Communication Information:</h3>
@@ -39,7 +41,7 @@ const Privacypolicy = () => {
         <h2 className="privacy-policy-title">How We Collect Information</h2>
         <p className="privacy-policy-text">We collect information from you in several ways, including:</p>
         <h3 className="privacy-policy-subtitle">Directly from you:</h3>
-        <p className="privacy-policy-text privacy-policy-indent">When you use the Site or our Services, we may automatically collect information about your device and how you use our Services.</p>
+        <p className="privacy-policy-text privacy-policy-indent">When you provide information to us directly, such as when you create an account, contact us, or place an order.</p>
         <h3 className="privacy-policy-subtitle">Automatically:</h3>
         <p className="privacy-policy-text privacy-policy-indent">When you use the Site or our Services, we may automatically collect information about your device and how you use our Services.</p>
         <h3 className="privacy-policy-subtitle">From third parties:</h3>

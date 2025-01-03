@@ -7,26 +7,6 @@ const Testimonials = () => {
 
   const testimonials = [
     {
-      text: "Your app brings so much peace and tolerance to our home.",
-      name: "Rachael, UK",
-      description: "on meditation's positive effect on family life",
-    },
-    {
-      text: "I came to learn that the storyline in my head ... was holding me back.",
-      name: "Peter, Belgium",
-      description: "on what he learned when sitting with himself",
-    },
-    {
-      text: "Headspace provides me with ... a connection to myself, and a disconnection from negative thoughts, feelings, and sensations.",
-      name: "Keri, UK",
-      description: "on finding her happy place",
-    },
-    {
-      text: "Change has always been scary, but meditation has allowed me to embrace change without fear.",
-      name: "Davide, London",
-      description: "on using meditation to embrace change",
-    },
-    {
       text: "Design Packaging Co. truly exceeded our expectations. They brought our vision to life with stunning packaging that perfectly reflects our brand. Highly recommend!",
       name: "Sarah J.",
       description: "on the packaging's reflection of their brand",
@@ -91,28 +71,7 @@ const Testimonials = () => {
 
         <Carousel.Item>
           <Row className="d-flex justify-content-center">
-            {testimonials.slice(3, 6).map((testimonial, index) => (
-              <Col lg={3} md={6} sm={12} key={index} className="mb-4">
-                <div
-                  className={`testimonial-card ${
-                    index === activeIndex ? 'active-testimonial' : ''
-                  } ${testimonial.highlight ? 'highlighted' : ''}`}
-                >
-                  <blockquote className="blockquote mb-3">
-                    <p>"{testimonial.text}"</p>
-                  </blockquote>
-                  <footer className="blockquote-footer">
-                    {testimonial.name} <cite>{testimonial.description}</cite>
-                  </footer>
-                </div>
-              </Col>
-            ))}
-          </Row>
-        </Carousel.Item>
-
-        <Carousel.Item>
-          <Row className="d-flex justify-content-center">
-            {testimonials.slice(6).map((testimonial, index) => (
+            {testimonials.slice(3).map((testimonial, index) => (
               <Col lg={3} md={6} sm={12} key={index} className="mb-4">
                 <div
                   className={`testimonial-card ${

@@ -1,0 +1,89 @@
+.process-section-custom {
+  background-color: #f8f9fa;
+}
+.process-description {
+  font-size: 1rem;
+  color: #010935;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.process-heading {
+  font-weight: 700;
+  color: #010935;
+  font-size: 38px;
+}
+
+.process-icon-box {
+  display: inline-block;
+  padding: 10px 0px;
+  width: 10%;
+  height: auto;
+  overflow: hidden;
+}
+
+.process-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image covers the box without distortion */
+}
+.process-heading-main{
+    font-weight: 700;
+    color: #010935;
+    font-size: 28px;
+}
+.process-description-main{
+  font-size: 14px;
+  color: #010935;
+  margin-bottom: 20px;
+}
+
+.process-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.process-list li {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 25px; /* Space for the icon */
+  line-height: 1.5; /* Adjust line height for proper vertical alignment */
+}
+
+.process-list li i {
+  color: green; /* You can change the color of the check icon */
+  font-size: 16px; /* Adjust the size of the check icon */
+  position: absolute; /* Position the icon relative to the list item */
+  left: 0; /* Align the icon to the left edge */
+  top: 50%; /* Vertically center the icon */
+  transform: translateY(-50%); /* Adjust for perfect vertical centering */
+  line-height: 1.5; /* Ensure the icon maintains the same line height as the text */
+}
+
+
+.process-img-fluid {
+  width: 85%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.process-row-custom {
+  margin-bottom: 30px;
+}
+
+.process-image-left {
+  text-align: left;
+}
+
+.process-image-right {
+  text-align: right;
+}
+@media (max-width: 768px) {
+  .process-heading {
+    font-size: 30px; /* Adjust font size for mobile view */
+  }
+  .process-img-fluid {
+    width: 99%;
+}
+}

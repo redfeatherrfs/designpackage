@@ -15,7 +15,7 @@ const PackagingSuccess = ({ items }) => { // Assuming 'items' is passed as a pro
         </Row>
 
         <h2 className="section-title text-left"> {/* Updated alignment class */}
-          <span className="highlighted-text">Total packaging success</span><br/>with 360° Design Packaging <br/>approach
+          <span className="highlighted-text">Why Choose </span><br/>Our Design and <br/>Packaging Services
         </h2>
 
         <Row className="justify-content-center">

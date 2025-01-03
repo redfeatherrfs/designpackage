@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Profiler } from 'react';
 import { Link } from 'react-router-dom';
 import HeaderSection from '../components/Header';
 import BannerSec from '../components/BannerSection';
@@ -13,6 +13,8 @@ import FeaturesSec from '../components/FeaturesSection';
 import PopupForm1 from '../components/PopupForm';
 import ArtworkDesign from '../components/ArtworkDesign';
 import ShowcaseSection from './ShowcaseSection';
+import ProcessSection from '../components/ProcessSection';
+import PackagingSection from '../components/PackagingSection';
 
 
 
@@ -23,8 +25,8 @@ const Home = () => {
     return (
         <>
             <Helmet>
-                <title>Affordable Design and Packaging Service | Design Packaging</title>
-                <meta name="description" content="Design Packaging offers premier design and packaging solutions. Unlimited concepts and revisions. 17 years of experience. 100% satisfaction guaranteed." />
+                <title>Design Services at Design Packaging</title>
+                <meta name="description" content="Our print-on-demand design services include logo, packaging design, web, character & mascot, illustration design, etc. We also provide print design solutions." />
                 <link rel="canonical" href="https://dsgnpackaging.com" />
             </Helmet>
 
@@ -35,10 +37,14 @@ const Home = () => {
                 description="Leave the design and Packaging work to us and focus on growing your business. 
                 Support your team with our broad range of customized design and packaging services."
                 textColor='white'
+                showPackagingButton={false} 
+
             />
             <LogoSection />
             <FeaturesSec/>
             <UniqueSection/>
+            <ProcessSection/>
+            <PackagingSection/>
             <ShowcaseSection/>
             <ArtworkDesign/>
             <FooterTopSec />

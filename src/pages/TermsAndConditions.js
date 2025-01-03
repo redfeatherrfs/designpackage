@@ -21,7 +21,7 @@ const Home = () => {
         <>
             <Helmet>
                 <title>Privacy Policy - Design Packaging</title>
-                <meta name="description" content="We prioritize your online privacy while delivering a valuable and enjoyable design and packaging experience." />
+                <meta name="description" content="We have terms and conditions for all clients. Enjoy a low initiation fee on projects with a full refund policy. Please review our terms and conditions." />
                 <link rel="canonical" href="https://dsgnpackaging.com/privacy-policy" />
             </Helmet>
             <HeaderSection />
@@ -35,11 +35,6 @@ const Home = () => {
             </div>
             <TermsAndConditionsSec />
             <Footer />
-
-
-
-
-
 
         </>
     );

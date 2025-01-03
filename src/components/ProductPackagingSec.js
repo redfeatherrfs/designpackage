@@ -36,7 +36,9 @@ const ProductPackagingSec = () => {
 
           {/* Right Column with Button */}
           <div className="col-4 d-flex align-items-center justify-content-end">
-          <button data-bs-toggle="modal" data-bs-target="#popupForm" className="custom-section-button">Browse full catalog</button>
+          {/* <button class="custom-section-button" onclick="window.location.href='/services'">Browse full catalog</button> */}
+          <a href="http://localhost:3000/services" class="custom-section-button">Browse full catalog</a>
+
           </div>
         </div>
       </div>

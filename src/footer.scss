@@ -144,7 +144,21 @@
         }
     }
 }
-
+.social-links {
+    display: flex;
+    gap: 10px; /* Adjust spacing */
+  }
+  
+  .social-link a {
+    color: #000; /* Default color */
+    text-decoration: none;
+    font-size: 20px; /* Icon size */
+  }
+  
+  .social-link a:hover {
+    color: #007bff; /* Change color on hover */
+  }
+  
 /* For screen 576px to 767px */
 @media (max-width: 767.98px) {
     .footer-section {

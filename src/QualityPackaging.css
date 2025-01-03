@@ -32,6 +32,8 @@
 .packaging-card .card-text {
   font-size: 14px;
   color: #777;
+  text-align: justify;
+
 }
 
 .packaging-image {

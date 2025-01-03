@@ -131,21 +131,22 @@ const ContactUs = () => {
                                     }}
                                 >
                                     <h3>Contact Information</h3>
-                                    <p>Say something to start a live chat</p>
-                                    <address>
-                                        <FaMapMarkerAlt /> Suite 204 - 600 Dumy Road<br />
-                                    </address>
-                                    <a href="tel:+15515543283" className="contactuspg-link">
-                                        <FaPhoneAlt /> +1-888-622-2819
-                                    </a><br />
-                                    <a href="mailto:support@designprinto.com" className="contactuspg-link">
-                                        <FaEnvelope /> quote@designpackaging.com
-                                    </a>
+                                        <p>Say something to start a live chat</p>
+                                        <address>
+                                            <FaMapMarkerAlt /> 43 3rd Ave, 2nd Floor, Edison, NJ 08837<br />
+                                        </address>
+                                        <a href="tel:+15515543283" className="contactuspg-link">
+                                            <FaPhoneAlt /> +1-551-554-3283
+                                        </a><br />
+                                        <a href="mailto:info@dsgnpackaging.com" className="contactuspg-link">
+                                            <FaEnvelope /> info@dsgnpackaging.com
+                                        </a>
+
                                     {/* Social Icons */}
                                     <div className="contactuspg-social-icons d-flex">
-                                        <a href="#" className="contactuspg-icon"><FaFacebookF /></a>
-                                        <a href="#" className="contactuspg-icon"><FaInstagram /></a>
-                                        <a href="#" className="contactuspg-icon"><FaLinkedin /></a>
+                                        <a href="https://www.facebook.com/dsgnpackaging/" className="contactuspg-icon"><FaFacebookF /></a>
+                                        <a href="https://www.instagram.com/dsgnpackaging/" className="contactuspg-icon"><FaInstagram /></a>
+                                        <a href="https://www.linkedin.com/company/dsgn-packaging/" className="contactuspg-icon"><FaLinkedin /></a>
 
                                     </div>
                                 </div>

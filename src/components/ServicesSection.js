@@ -4,6 +4,19 @@ import Brand from '../images/Brand Identity Design.png';
 import Digital from '../images/Digital Design Services.png';
 import Character from '../images/Illustration & Character Design.png';
 import Packaging from '../images/Packaging Design & Development.png';
+import Experience from '../images/user-experience.png';
+import responsive from '../images/responsive-design.png';
+import Driven from '../images/Data-Driven Design.png';
+import Accessibility from '../images/Accessibility.png';
+import Strategic from '../images/Strategic Packaging.png';
+import Sustainable from '../images/Sustainable Packaging.png';
+import Consistency from '../images/Brand Consistency.png';
+import Appeal from '../images/Shelf Appeal.png';
+import storytelling from '../images/storytelling.png';
+import Memorable from '../images/Unique and Memorable Styles.png';
+import Adaptability from '../images/Versatility and Adaptability.png';
+import Concept from '../images/Concept Development.png';
+
 
 
 
@@ -37,74 +50,75 @@ const App = () => {
         description: "Guide the implementation of your brand identity across various touchpoints such as websites, social media, marketing materials, and merchandise."
       },
       { 
-        title: "Illustration & Character Design", 
+        title: "Brand Evolution", 
         icon: Character, 
         description: "Continuously monitor and adapt your brand identity to stay relevant and competitive in the ever-changing market."
+       
       },
     ],
     tab2: [
       { 
         title: "User-Centered Design", 
-        icon: "path/to/your/design-concept-icon.png", 
+        icon: Experience, 
         description: "Focus on creating intuitive and engaging user experiences for websites, mobile apps, and other digital platforms."
       },
       { 
         title: "Responsive Design", 
-        icon: "path/to/your/3d-modeling-icon.png", 
+        icon: responsive, 
         description: "Ensure seamless functionality and visual appeal across all devices, from desktops to smartphones and tablets."
       },
       { 
         title: "Data-Driven Design", 
-        icon: "path/to/your/graphic-design-icon.png", 
+        icon: Driven, 
         description: "Utilize data and analytics to understand user behavior and make informed design decisions that drive conversions and engagement."
       },
       { 
         title: "Accessibility", 
-        icon: "path/to/your/brand-identity-icon.png", 
+        icon: Accessibility, 
         description: "Design inclusive digital experiences that are accessible to users with disabilities, adhering to accessibility standards and guidelines."
       },
     ],
     tab3: [
       { 
         title: "Strategic Packaging", 
-        icon: "path/to/your/prototyping-icon.png", 
+        icon: Strategic, 
         description: "Design packaging that effectively communicates brand values, product information, and target audience appeal."
       },
       { 
         title: "Sustainable Packaging", 
-        icon: "path/to/your/material-testing-icon.png", 
+        icon: Sustainable, 
         description: "Explore eco-friendly materials and packaging solutions to minimize environmental impact."
       },
       { 
         title: "Brand Consistency", 
-        icon: "path/to/your/iterative-designs-icon.png", 
+        icon: Consistency, 
         description: "Ensure packaging design aligns seamlessly with the overall brand identity and visual language."
       },
       { 
         title: "Shelf Appeal", 
-        icon: "path/to/your/proof-of-concept-icon.png", 
+        icon: Appeal, 
         description: "Create visually striking packaging that stands out on store shelves and attracts consumer attention."
       },
     ],
     tab4: [
       { 
         title: "Storytelling through Visuals", 
-        icon: "path/to/your/manufacturing-icon.png", 
+        icon: storytelling, 
         description: "Create compelling illustrations and characters that effectively communicate narratives, emotions, and brand messages."
       },
       { 
         title: "Unique and Memorable Styles", 
-        icon: "path/to/your/quality-control-icon.png", 
+        icon: Memorable, 
         description: "Develop distinctive illustration and character styles that reflect the brand's personality and resonate with the target audience."
       },
       { 
         title: "Versatility and Adaptability", 
-        icon: "path/to/your/mass-production-icon.png", 
+        icon: Adaptability, 
         description: "Create illustrations and characters that can be used across various platforms and applications, from marketing materials to digital products."
       },
       { 
         title: "Concept Development", 
-        icon: "path/to/your/efficiency-analysis-icon.png", 
+        icon: Concept, 
         description: "Collaborate with clients to develop original and creative concepts for illustrations and characters that bring their ideas to life."
       },
     ],

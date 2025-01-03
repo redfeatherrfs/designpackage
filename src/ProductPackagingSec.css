@@ -36,6 +36,7 @@
   color: #000000;
   border-radius: 5px;
   transition: background-color 0.3s ease;
+  text-decoration: none;
 }
 
 .custom-section-button:hover {

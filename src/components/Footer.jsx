@@ -33,25 +33,39 @@ const Footer = () => {
                                     <p className="gray-font ff-arial">Connect with us!</p>
                                     <div className="social-links-container">
                                         <div className="d-flex gap-3">
-                                            <div className="social-link social-link-linkedin">
-                                                <i className="fa-brands fa-linkedin-in"></i>
-                                            </div>
+                                        <div className="social-link social-link-linkedin">
+                                                    <a
+                                                        href="https://www.linkedin.com/company/dsgn-packaging/"
+                                                        className="contactuspg-icon"
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                    >
+                                                        <i className="fa-brands fa-linkedin-in"></i>
+                                                    </a>
+                                                    </div>
 
-                                            <div className="social-link social-link-facebook">
-                                                <i className="fa-brands fa-facebook-f"></i>
-                                            </div>
+                                                    <div className="social-link social-link-facebook">
+                                                    <a
+                                                        href="https://www.facebook.com/dsgnpackaging/"
+                                                        className="contactuspg-icon"
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                    >
+                                                        <i className="fa-brands fa-facebook-f"></i>
+                                                    </a>
+                                                    </div>
 
-                                            <div className="social-link social-link-instagram">
-                                                <i className="fa-brands fa-instagram"></i>
-                                            </div>
-
-                                            <div className="social-link social-link-twitter">
-                                                <i className="fa-brands fa-twitter"></i>
-                                            </div>
-
-                                            <div className="social-link social-link-pinterest">
-                                                <i className="fa-brands fa-pinterest-p"></i>
-                                            </div>
+                                                    <div className="social-link social-link-instagram">
+                                                    <a
+                                                        href="https://www.instagram.com/dsgnpackaging/"
+                                                        className="contactuspg-icon"
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                    >
+                                                        <i className="fa-brands fa-instagram"></i>
+                                                    </a>
+                                                    </div>
+  
                                         </div>
                                     </div>
                                 </div>
@@ -100,10 +114,10 @@ const Footer = () => {
                                 <h5 className='text-white ff-inter'>Company</h5>
 
                                 <div className="ff-arial">
+                                    <div className='mb-2'><Link to="/" className='gray-font text-decoration-none'>Home</Link></div>
                                     <div className='mb-2'><Link to="/services"  className='gray-font text-decoration-none'>Services</Link></div>
                                     <div className='mb-2'><Link to="/about-us" className='gray-font text-decoration-none'>About Us</Link></div>
                                     <div className='mb-2'><Link to="/contact-us" className='gray-font text-decoration-none'>Contact Us</Link></div>
-                                    <div className='mb-2'> <Link to="#" className='gray-font text-decoration-none' data-bs-toggle="modal" data-bs-target="#popupForm"> Request a quote</Link></div>
                                     {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Hours & Locations</Link></div>
                                     <div className='mb-2'><Link className='gray-font text-decoration-none'>Careers</Link></div> */}
                                 </div>
@@ -114,10 +128,12 @@ const Footer = () => {
 
                                 <div className="ff-arial">
                                     {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Blog</Link></div> */}
-                                    <div className='mb-2'><Link className='gray-font text-decoration-none'>Help Center & FAQ</Link></div>
+                                    {/* <div className='mb-2'><Link to="/faq" className='gray-font text-decoration-none'>Help Center & FAQ</Link></div> */}
                                     {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Artwork Guidelines</Link></div> */}
                                     <div className='mb-2'><Link to="/terms-and-conditions" className='gray-font text-decoration-none'>Terms & Conditions</Link></div>
                                     <div className='mb-2'><Link to="/privacy-policy" className='gray-font text-decoration-none'>Privacy Policy</Link></div>
+                                    <div className='mb-2'><Link to="/contact-us" className='gray-font text-decoration-none'>Request a quote</Link></div>
+
                                     {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Sitemap</Link></div> */}
                                 </div>
                             </div>

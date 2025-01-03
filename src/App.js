@@ -1,5 +1,5 @@
-import React from 'react';
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import About from './pages/AboutUs';
 import ContactUs from './pages/ContactUs';
@@ -8,12 +8,21 @@ import TermsAndConditions from './pages/TermsAndConditions';
 import ThankYouPage from './pages/ThankYou';
 import Services from './pages/Services';
 
+// ScrollToTop Component
+const ScrollToTop = () => {
+    const location = useLocation();
 
+    useEffect(() => {
+        window.scrollTo(0, 0); // Scrolls to the top of the page
+    }, [location]);
 
+    return null;
+};
 
 const App = () => {
     return (
         <Router>
+            <ScrollToTop />
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/about-us" element={<About />} />
@@ -22,9 +31,6 @@ const App = () => {
                 <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
                 <Route path="/thank-you" element={<ThankYouPage />} />
                 <Route path="/services" element={<Services />} />
-
-
-
             </Routes>
         </Router>
     );
