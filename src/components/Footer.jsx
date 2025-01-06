@@ -141,13 +141,16 @@ const Footer = () => {
                             <div className="col-md-4 col-lg-3 mt-3 mt-lg-0">
                                 <h5 className='text-white ff-inter'>Sustainability</h5>
 
-                                <p className="gray-font ff-arial m-0">Design Packaging is pushing change for a greener tomorrow. For every order, trees are planted through the National Forest Foundation.</p>
+                                <p className="gray-font ff-arial m-0">When you choose Design Packaging, you're not just getting packaging; 
+                                you're also contributing to a greener planet. For each order, they plant a tree through the National Forest Foundation.</p>
                             </div>
 
                             <div className="col-md-4 col-lg mt-3 mt-lg-0">
                                 <h5 className='text-white ff-inter'>Compliance</h5>
 
-                                <p className="gray-font ff-arial m-0">Design Packaging is committed to delivering manufacturing excellence.</p>
+                                <p className="gray-font ff-arial m-0">Design Packaging meticulously adheres to all relevant regulations and industry standards. 
+                                    This includes strict compliance with food safety regulations, ensuring accurate and informative labeling, and meeting all 
+                                    environmental requirements.</p>
                             </div>
                         </div>
                     </div>

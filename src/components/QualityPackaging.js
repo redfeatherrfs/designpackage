@@ -11,11 +11,11 @@ const QualityPackaging = () => {
           <Col md={6}>
             <h2 className="packaging-title">Quality Packaging, Affordable Prices</h2>
             <p className="packaging-description">
-              Premium design and packaging should not cost a fortune. We provide a fair range of affordable design and packaging services that relate to your requirements as well as help to save costs. Our committed team of skilled experts works out to achieve great value by using the most affordable solutions but with no compromise on quality or creativity.
-            </p>
-            <p className="packaging-description">
-              We recognize that every company has its budget limitations. So, we have flexible pricing options and transparent cost breakdowns. We closely work with you to understand your budget and develop a customized solution that fits your financial parameters. Our aim is to provide you with great quality, affordable design, and packaging services that will help you achieve your business goals and enhance the success of your brand.
-            </p>
+            Premium design and packaging should not cost a fortune. We provide a fair range of affordable design and packaging 
+            services that relate to your requirements as well as help to save costs. Our committed team of skilled experts who 
+            are more than one beginner in design and packaging works out to achieve great value by using the most affordable 
+            solutions but with no compromise on quality or creativity. We have innovative 
+            techniques and knowledge of the industry that can ensure you get the most value out of the investment.</p>
             <Row className="custom-packaging-row">
               <Col md={6}>
                 <Card className="packaging-card">

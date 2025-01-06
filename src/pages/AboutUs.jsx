@@ -81,22 +81,22 @@ const About = () => {
         {
             percent: '40%',
             title: 'Cost & time saved',
-            description: 'From industry leading packaging solutions aimed at reducing your time and costs for the best ROI.',
+            description: 'Streamlining processes and automation reduce costs and free up valuable employee time.',
         },
         {
             percent: '50%',
             title: 'More sustainable packaging',
-            description: 'By leveraging our green packaging and talented team of structural engineers to minimize material usage.',
+            description: 'Eco-friendly packaging minimizes environmental impact and enhances brand image.',
         },
         {
             percent: '25%',
             title: 'Increase in sales',
-            description: 'With our award winning packaging designers that focus on building effective first impressions.',
+            description: 'Improved customer experience and effective marketing drive sales growth.',
         },
         {
             percent: '100%',
             title: 'More reliable service',
-            description: 'With our committed packaging specialists that is here for you 24/7 before and after the project.',
+            description: 'Consistent and reliable service builds trust and customer loyalty.',
         },
     ]
 
