@@ -9,7 +9,7 @@ import TinContainers from '../images/Home/apparel-packaging-solution.webp.png';
 import PopDisplays from '../images/Home/candle-packaging-solution.webp.png';
 import StickersAndLabels from '../images/Home/bakery-and-cake-packaging-solution.webp.png';
 import TissuePaperAndLiners from '../images/Home/apparel-packaging-solution.webp.png';
-import PackingTape from '../images/Home/apparel-packaging-solution.webp.png';
+import PackingTape from '../images/Home/pack.jpeg';
 import CardInserts from '../images/Home/apparel-packaging-solution.webp.png';
 
 // Features data

@@ -127,9 +127,10 @@ const Footer = () => {
                                 <h5 className='text-white ff-inter'>Resources</h5>
 
                                 <div className="ff-arial">
-                                    {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Blog</Link></div> */}
+                                  <div className='mb-2'><Link to="/Blogs" className='gray-font text-decoration-none'>Blog</Link></div>
                                     {/* <div className='mb-2'><Link to="/faq" className='gray-font text-decoration-none'>Help Center & FAQ</Link></div> */}
                                     {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Artwork Guidelines</Link></div> */}
+                                   
                                     <div className='mb-2'><Link to="/terms-and-conditions" className='gray-font text-decoration-none'>Terms & Conditions</Link></div>
                                     <div className='mb-2'><Link to="/privacy-policy" className='gray-font text-decoration-none'>Privacy Policy</Link></div>
                                     <div className='mb-2'><Link to="/contact-us" className='gray-font text-decoration-none'>Request a quote</Link></div>

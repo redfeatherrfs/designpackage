@@ -14,8 +14,8 @@ import endlessResultsPointsImg4 from '../images/About Us/global-supply-chain.png
 import FooterTopSec from '../components/FooterTop';
 import PopupForm1 from '../components/PopupForm';
 import HeaderSection from '../components/Header';
-import BannerSec from '../components/BannerSection';
 import Footer from '../components/Footer';
+import BannerSec from '../components/BannerSection';
 import { Helmet } from 'react-helmet'
 import LogoSection from '../components/logos';
 
