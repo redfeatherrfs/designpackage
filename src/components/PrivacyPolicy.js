@@ -1,5 +1,7 @@
 import React from 'react';
 import "../privacypolicy.css"; // Include your custom CSS
+import { Button } from 'react-bootstrap';
+
 
 const Privacypolicy = () => {
   return (
@@ -95,6 +97,9 @@ const Privacypolicy = () => {
 
          If you have any questions about this Privacy Policy, please get in touch with us at <a href="mailto:info@dsgnpackaging.com">info@dsgnpackaging.com</a></p>
       </section>
+      <Button variant="primary" href="/" className="return-home-btn mt-3">
+              Return to Home
+            </Button>
     </div>
   );
 };

@@ -9,6 +9,8 @@ import TinContainers from '../images/Home/apparel-packaging-solution.webp.png';
 import PopDisplays from '../images/Home/candle-packaging-solution.webp.png';
 import StickersAndLabels from '../images/Home/bakery-and-cake-packaging-solution.webp.png';
 import TissuePaperAndLiners from '../images/Home/apparel-packaging-solution.webp.png';
+import chocolate from '../images/Home/chocolate.jpg';
+
 import PackingTape from '../images/Home/pack.jpeg';
 import CardInserts from '../images/Home/apparel-packaging-solution.webp.png';
 
@@ -31,7 +33,7 @@ const features = [
   },
   {
     title: 'Chocolate Packaging',
-    image: TissuePaperAndLiners,
+    image: chocolate,
     description: 'Eye-catching, and protective, using foil, boxes, and sustainable materials.',
   },
   {
@@ -89,7 +91,8 @@ const ShopPackagingSec = () => {
         <div className="swiper-wrapper">
           {features.map((feature, index) => (
             <div className="swiper-slide" key={index}>
-              <img src={feature.image} alt={feature.title} />
+              <img src={feature.image} alt={feature.title}   style={{ width: "100%", height: "200px", objectFit: "cover" }} 
+  />
               <h3>{feature.title}</h3>
               <p>{feature.description}</p>
             </div>

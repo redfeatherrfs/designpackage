@@ -63,27 +63,68 @@ const ContactUs = () => {
         });
     };
 
-    const validateEmailAndPhone = () => {
-        console.log(document.querySelector('.contactuspg-form input[name=email]'));
-        console.log(document.querySelector('.contactuspg-form input[name=phone]'));
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
-            phoneRegex = /^\+1\d{10}$/
-        if (!emailRegex.test(formData.email))
-            document.querySelector('.contactuspg-form input[name=email]').classList.add('is-invalid')
-        else
-            document.querySelector('.contactuspg-form input[name=email]').classList.remove('is-invalid')
-        if (!phoneRegex.test(formData.phone))
-            document.querySelector('.contactuspg-form input[name=phone]').classList.add('is-invalid');
-        else
-            document.querySelector('.contactuspg-form input[name=phone]').classList.remove('is-invalid');
-        return phoneRegex.test(formData.phone) && emailRegex.test(formData.email)
+    
+
+
+    const validateFormFields = (formFieldName = null) => {
+        let isValid = true
+        const regexes = {
+            firstName: /^[A-Za-z][A-Za-z\s]{0,49}$/,  // ✅ First Name (Alphabetic, max 50 characters)
+            lastName: /^[A-Za-z][A-Za-z\s]{0,49}$/,   // ✅ Last Name (Alphabetic, max 50 characters)
+           
+            email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, 
+            phone: /^\+?\d{10,15}$/, 
+            message: /^(?!\s+$)[^\s].{0,1999}$/, 
+            subject: /^[A-Za-z][A-Za-z\s]{0,49}$/, 
+            service: /^[A-Za-z][A-Za-z\s]{0,49}$/,
+        };
+        
+
+        if (formFieldName) {
+            isValid = regexes[formFieldName].test(formData[formFieldName])
+            if (!isValid)
+                document.querySelector(formFieldName !== 'message' ? `.contactuspg-form input[name=${formFieldName}]` : `.contactuspg-form textarea[name=${formFieldName}]`).classList.add('is-invalid')
+            else
+                document.querySelector(formFieldName !== 'message' ? `.contactuspg-form input[name=${formFieldName}]` : `.contactuspg-form textarea[name=${formFieldName}]`).classList.remove('is-invalid')
+        } else {
+            for (const key in regexes) {
+                if (Object.prototype.hasOwnProperty.call(regexes, key)) {
+                    const regex = regexes[key];
+                    const fieldIsValid = regex.test(formData[key]);
+
+                    // Update validity of the form
+                    if (!fieldIsValid) isValid = false;
+
+                    // Add or remove the "is-invalid" class
+                    const selector = key !== 'message'
+                        ? `.contactuspg-form input[name=${key}]`
+                        : `.contactuspg-form textarea[name=${key}]`
+
+                    const fieldElement = document.querySelector(selector)
+
+                    if (fieldElement) {
+                        if (!fieldIsValid)
+                            fieldElement.classList.add('is-invalid')
+                        else
+                            fieldElement.classList.remove('is-invalid')
+                    }
+                }
+            }
+
+            // Return the overall validity
+            return isValid;
+        }
     }
 
+
+    
     const handleSubmit = async e => {
         e.preventDefault()
         // Email & phone validation
-        if (!validateEmailAndPhone())
+        if (!validateFormFields())
             return
+
+     
         setLoading(true)
         await fetch("https://dsgnpackaging.com/php_mailer/contact.php", {
             method: 'POST',
@@ -113,7 +154,7 @@ const ContactUs = () => {
                 <h1 className="breadcrumb-heading" >Get in touch and let us <br />know how we can help.</h1>
             </div>
 
-            <section className="contactuspg-section py-5">
+            <section className="contactuspg-section py-5 ">
                 <div className="container">
                     <div className="row justify-content-center">
                     </div>
@@ -133,7 +174,10 @@ const ContactUs = () => {
                                     <h3>Contact Information</h3>
                                         <p>Say something to start a live chat</p>
                                         <address>
-                                            <FaMapMarkerAlt /> 43 3rd Ave, 2nd Floor, Edison, NJ 08837<br />
+                                            <FaMapMarkerAlt />  
+                                            <a href="https://www.google.com/maps/search/?api=1&amp;query=41+Winthrop+Rd,+Edison,+NJ+08817" target="_blank" rel="noopener noreferrer" class="text-light text-decoration-none"> 41 Winthrop Rd, Edison, NJ 08817</a>
+                                            
+                                            <br />
                                         </address>
                                         <a href="tel:+15515543283" className="contactuspg-link">
                                             <FaPhoneAlt /> +1-551-554-3283
@@ -152,35 +196,47 @@ const ContactUs = () => {
                                 </div>
                             </div>
                             {/* Second Column - Form */}
-                            <div className="col-lg-7 contactuspg-form  p-4">
+                            <div className="hero-section col-lg-7 contactuspg-form  p-4">
                                 <form method='POST' onSubmit={handleSubmit}>
                                     <div className="row">
                                         <div className="col-md-6 mb-3">
-                                            <input type="text" className="form-control contactuspg-input" onChange={handleChange} value={formData.firstName} name='firstName' placeholder="First Name" required />
+                                            <input type="text" name='firstName' className="form-control contactuspg-input" value={formData.firstName} placeholder="First Name" onChange={handleChange} maxLength="51" onKeyUp={() => validateFormFields('firstName')} required />
+                                            <div className="invalid-feedback">
+                                                Not allowed more than 50 characters and it must be alphabetic
+                                            </div>
                                         </div>
                                         <div className="col-md-6 mb-3">
-                                            <input type="text" className="form-control contactuspg-input" onChange={handleChange} value={formData.lastName} name='lastName' placeholder="Last Name" required />
+                                            <input type="text" className="form-control contactuspg-input"   value={formData.lastName} name='lastName' placeholder="Last Name"  onChange={handleChange} maxLength="51" onKeyUp={() => validateFormFields('lastName')} required  />
+                                            <div className="invalid-feedback">
+                                                Not allowed more than 50 characters and it must be alphabetic
+                                            </div>
                                         </div>
                                     </div>
                                     <div className="row">
                                         <div className="col-md-6 mb-3">
-                                            <input type="email" className="form-control contactuspg-input" onChange={handleChange} value={formData.email} name='email' placeholder="Email" required />
+                                            <input type="email" className="form-control contactuspg-input" onChange={handleChange} value={formData.email} name='email' placeholder="Email" onKeyUp={() => validateFormFields('email')}  required />
                                             <div className="invalid-feedback">
                                                 Invalid Email address
                                             </div>
                                         </div>
                                         <div className="col-md-6 mb-3">
-                                            <input type="tel" className="form-control contactuspg-input" onChange={handleChange} value={formData.phone} name='phone' placeholder="Phone Number" required />
+                                            <input type="tel" className="form-control contactuspg-input" onChange={handleChange} value={formData.phone} name='phone' placeholder="Phone Number" onKeyUp={() => validateFormFields('phone')} required />
                                             <div className="invalid-feedback">
                                                 Invalid Phone number. Example: +19876543210
                                             </div>
                                         </div>
                                     </div>
                                     <div className="mb-3">
-                                        <input type="text" className="form-control contactuspg-input" onChange={handleChange} value={formData.subject} name='subject' placeholder="Subject" required />
+                                        <input type="text" className="form-control contactuspg-input" onChange={handleChange} value={formData.subject} name='subject' placeholder="Subject" required onKeyUp={() => validateFormFields('subject')} />
+                                        <div className="invalid-feedback">
+                                                        Not allowed more than 50 characters and it must be alphabetic
+                                                    </div>
                                     </div>
                                     <div className="mb-3">
-                                        <textarea className="form-control contactuspg-input" rows="5" onChange={handleChange} value={formData.message} name='message' placeholder="Message" required></textarea>
+                                        <textarea className="form-control contactuspg-input" rows="5" onChange={handleChange} value={formData.message} name='message' placeholder="Message" onKeyUp={() => validateFormFields('message')} required></textarea>
+                                        <div className="invalid-feedback">
+                                                        Whitespaces are not allowed in beginning & message should not be more than 2000 characters.
+                                                    </div>
                                     </div>
                                     <div className="text-end">
                                         <button type="submit" className="btn btn-submit" disabled={loading}>

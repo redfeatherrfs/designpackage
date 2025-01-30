@@ -49,9 +49,9 @@ const Testimonials = () => {
         controls={false}  // removes the next/previous buttons
       >
         <Carousel.Item>
-          <Row className="d-flex justify-content-center">
+          <Row className="d-flex justify-content-center g-3">
             {testimonials.slice(0, 3).map((testimonial, index) => (
-              <Col lg={3} md={6} sm={12} key={index} className="mb-4">
+              <Col lg={3} md={4} sm={12} key={index} className="mb-4">
                 <div
                   className={`testimonial-card ${
                     index === activeIndex ? 'active-testimonial' : ''
@@ -70,9 +70,9 @@ const Testimonials = () => {
         </Carousel.Item>
 
         <Carousel.Item>
-          <Row className="d-flex justify-content-center">
+          <Row className="d-flex justify-content-center g-3">
             {testimonials.slice(3).map((testimonial, index) => (
-              <Col lg={3} md={6} sm={12} key={index} className="mb-4">
+              <Col lg={3} md={4} sm={12} key={index} className="mb-4">
                 <div
                   className={`testimonial-card ${
                     index === activeIndex ? 'active-testimonial' : ''
