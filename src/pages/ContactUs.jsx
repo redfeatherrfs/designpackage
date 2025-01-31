@@ -200,13 +200,13 @@ const ContactUs = () => {
                                 <form method='POST' onSubmit={handleSubmit}>
                                     <div className="row">
                                         <div className="col-md-6 mb-3">
-                                            <input type="text" name='firstName' className="form-control contactuspg-input" value={formData.firstName} placeholder="First Name" onChange={handleChange} maxLength="51" onKeyUp={() => validateFormFields('firstName')} required />
+                                            <input type="text" name='firstName' className="form-control contactuspg-input" value={formData.firstName} placeholder="First Name *" onChange={handleChange} maxLength="51" onKeyUp={() => validateFormFields('firstName')} required />
                                             <div className="invalid-feedback">
                                                 Not allowed more than 50 characters and it must be alphabetic
                                             </div>
                                         </div>
                                         <div className="col-md-6 mb-3">
-                                            <input type="text" className="form-control contactuspg-input"   value={formData.lastName} name='lastName' placeholder="Last Name"  onChange={handleChange} maxLength="51" onKeyUp={() => validateFormFields('lastName')} required  />
+                                            <input type="text" className="form-control contactuspg-input"   value={formData.lastName} name='lastName' placeholder="Last Name *"  onChange={handleChange} maxLength="51" onKeyUp={() => validateFormFields('lastName')} required  />
                                             <div className="invalid-feedback">
                                                 Not allowed more than 50 characters and it must be alphabetic
                                             </div>
@@ -214,26 +214,26 @@ const ContactUs = () => {
                                     </div>
                                     <div className="row">
                                         <div className="col-md-6 mb-3">
-                                            <input type="email" className="form-control contactuspg-input" onChange={handleChange} value={formData.email} name='email' placeholder="Email" onKeyUp={() => validateFormFields('email')}  required />
+                                            <input type="email" className="form-control contactuspg-input" onChange={handleChange} value={formData.email} name='email' placeholder="Email *" onKeyUp={() => validateFormFields('email')}  required />
                                             <div className="invalid-feedback">
                                                 Invalid Email address
                                             </div>
                                         </div>
                                         <div className="col-md-6 mb-3">
-                                            <input type="tel" className="form-control contactuspg-input" onChange={handleChange} value={formData.phone} name='phone' placeholder="Phone Number" onKeyUp={() => validateFormFields('phone')} required />
+                                            <input type="tel" className="form-control contactuspg-input" onChange={handleChange} value={formData.phone} name='phone' placeholder="Phone Number *" onKeyUp={() => validateFormFields('phone')} required />
                                             <div className="invalid-feedback">
                                                 Invalid Phone number. Example: +19876543210
                                             </div>
                                         </div>
                                     </div>
                                     <div className="mb-3">
-                                        <input type="text" className="form-control contactuspg-input" onChange={handleChange} value={formData.subject} name='subject' placeholder="Subject" required onKeyUp={() => validateFormFields('subject')} />
+                                        <input type="text" className="form-control contactuspg-input" onChange={handleChange} value={formData.subject} name='subject' placeholder="Subject *" required onKeyUp={() => validateFormFields('subject')} />
                                         <div className="invalid-feedback">
                                                         Not allowed more than 50 characters and it must be alphabetic
                                                     </div>
                                     </div>
                                     <div className="mb-3">
-                                        <textarea className="form-control contactuspg-input" rows="5" onChange={handleChange} value={formData.message} name='message' placeholder="Message" onKeyUp={() => validateFormFields('message')} required></textarea>
+                                        <textarea className="form-control contactuspg-input" rows="5" onChange={handleChange} value={formData.message} name='message' placeholder="Message *" onKeyUp={() => validateFormFields('message')} required></textarea>
                                         <div className="invalid-feedback">
                                                         Whitespaces are not allowed in beginning & message should not be more than 2000 characters.
                                                     </div>
