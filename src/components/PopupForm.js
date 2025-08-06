@@ -27,11 +27,63 @@ const PopupForm1 = () => {
         return phoneRegex.test(formData.phone) && emailRegex.test(formData.email);
     };
 
+
+    const validateFormFields = (formFieldName = null) => {
+        let isValid = true
+        const regexes = {
+            name: /^[A-Za-z][A-Za-z\s]{0,49}$/,  // ✅ First Name (Alphabetic, max 50 characters)
+            
+            email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, 
+            phone: /^\+?\d{10,15}$/, 
+            message: /^(?!\s+$)[^\s].{0,1999}$/, 
+            subject: /^[A-Za-z][A-Za-z\s]{0,49}$/, 
+            service: /^[A-Za-z][A-Za-z\s]{0,49}$/,
+        };
+        
+
+        if (formFieldName) {
+            isValid = regexes[formFieldName].test(formData[formFieldName])
+            if (!isValid)
+                document.querySelector(formFieldName !== 'message' ? `.contactuspg-form input[name=${formFieldName}]` : `.contactuspg-form textarea[name=${formFieldName}]`).classList.add('is-invalid')
+            else
+                document.querySelector(formFieldName !== 'message' ? `.contactuspg-form input[name=${formFieldName}]` : `.contactuspg-form textarea[name=${formFieldName}]`).classList.remove('is-invalid')
+        } else {
+            for (const key in regexes) {
+                if (Object.prototype.hasOwnProperty.call(regexes, key)) {
+                    const regex = regexes[key];
+                    const fieldIsValid = regex.test(formData[key]);
+
+                    // Update validity of the form
+                    if (!fieldIsValid) isValid = false;
+
+                    // Add or remove the "is-invalid" class
+                    const selector = key !== 'message'
+                        ? `.contactuspg-form input[name=${key}]`
+                        : `.contactuspg-form textarea[name=${key}]`
+
+                    const fieldElement = document.querySelector(selector)
+
+                    if (fieldElement) {
+                        if (!fieldIsValid)
+                            fieldElement.classList.add('is-invalid')
+                        else
+                            fieldElement.classList.remove('is-invalid')
+                    }
+                }
+            }
+
+            // Return the overall validity
+            return isValid;
+        }
+    }
+
+
+
     const handleSubmit = async e => {
         e.preventDefault();
 
         // Email & phone validation
-        if (!validateEmailAndPhone())
+        if (!validateFormFields())
             return;
 
         setLoading(true);
@@ -68,7 +120,7 @@ const PopupForm1 = () => {
                         <h4 className="modal-title">Get a Quote</h4>
                         <button type="button" className="btn-close" data-bs-dismiss="modal"></button>
                     </div>
-                    <div className="modal-body pt-0">
+                    <div className="contactuspg-form modal-body pt-0">
                         <form method='POST' onSubmit={handleSubmit}>
                             <div className="mb-3 input-group">
                                 <span className="input-group-text"><FaUser /></span>
@@ -80,8 +132,12 @@ const PopupForm1 = () => {
                                     name='name' 
                                     value={formData.name} 
                                     onChange={handleChange} 
+                                    onKeyUp={() => validateFormFields('name')}
                                     required 
                                 />
+                                <div className="invalid-feedback">
+                                                        Not allowed more than 50 characters and it must be alphabetic
+                                                    </div>
                             </div>
                             <div className="mb-3 input-group">
                                 <span className="input-group-text"><FaEnvelope /></span>
@@ -93,8 +149,12 @@ const PopupForm1 = () => {
                                     name='email' 
                                     value={formData.email} 
                                     onChange={handleChange} 
+                                    onKeyUp={() => validateFormFields('email')}
                                     required 
                                 />
+                                <div className="invalid-feedback">
+                                                Invalid Email address
+                                            </div>
                             </div>
                             <div className="mb-3 input-group">
                                 <span className="input-group-text"><FaPhone /></span>
@@ -106,8 +166,12 @@ const PopupForm1 = () => {
                                     name='phone' 
                                     value={formData.phone} 
                                     onChange={handleChange} 
+                                    onKeyUp={() => validateFormFields('phone')}
                                     required 
                                 />
+                                <div className="invalid-feedback">
+                                                Invalid Phone number. Example: +19876543210
+                                            </div>
                             </div>
                             <div className="mb-3">
                                 <label htmlFor="message" className="form-label">Message</label>
@@ -120,9 +184,13 @@ const PopupForm1 = () => {
                                         rows="5" 
                                         name='message' 
                                         onChange={handleChange} 
+                                        onKeyUp={() => validateFormFields('message')} 
                                         value={formData.message} 
                                         required 
                                     />
+                                     <div className="invalid-feedback">
+                                                        Whitespaces are not allowed in beginning & message should not be more than 2000 characters.
+                                                    </div>
                                 </div>
                             </div>
                             <div className="d-grid mb-3">

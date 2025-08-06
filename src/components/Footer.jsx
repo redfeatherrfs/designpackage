@@ -110,8 +110,8 @@ const Footer = () => {
                                 </div>
                             </div> */}
 
-                            <div className="col-md-4 mt-3 mt-md-0 col-lg">
-                                <h5 className='text-white ff-inter'>Company</h5>
+<div className="col-md-4 col-lg-3 mt-3 mt-lg-0 align-self-start">
+<h5 className='text-white ff-inter'>Company</h5>
 
                                 <div className="ff-arial">
                                     <div className='mb-2'><Link to="/" className='gray-font text-decoration-none'>Home</Link></div>
@@ -123,13 +123,14 @@ const Footer = () => {
                                 </div>
                             </div>
 
-                            <div className="col-md-4 mt-3 mt-md-0 col-lg">
+                            <div className="col-md-4 col-lg-3 mt-3 mt-lg-0 align-self-start">
                                 <h5 className='text-white ff-inter'>Resources</h5>
 
                                 <div className="ff-arial">
-                                    {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Blog</Link></div> */}
+                                  <div className='mb-2'><Link to="/Blogs" className='gray-font text-decoration-none'>Blog</Link></div>
                                     {/* <div className='mb-2'><Link to="/faq" className='gray-font text-decoration-none'>Help Center & FAQ</Link></div> */}
                                     {/* <div className='mb-2'><Link className='gray-font text-decoration-none'>Artwork Guidelines</Link></div> */}
+                                   
                                     <div className='mb-2'><Link to="/terms-and-conditions" className='gray-font text-decoration-none'>Terms & Conditions</Link></div>
                                     <div className='mb-2'><Link to="/privacy-policy" className='gray-font text-decoration-none'>Privacy Policy</Link></div>
                                     <div className='mb-2'><Link to="/contact-us" className='gray-font text-decoration-none'>Request a quote</Link></div>
@@ -138,14 +139,16 @@ const Footer = () => {
                                 </div>
                             </div>
 
-                            <div className="col-md-4 col-lg-3 mt-3 mt-lg-0">
+                            <div className="col-md-4 col-lg-3 mt-3 mt-lg-0 align-self-start">
+
                                 <h5 className='text-white ff-inter'>Sustainability</h5>
+                                
 
                                 <p className="gray-font ff-arial m-0">When you choose Design Packaging, you're not just getting packaging; 
                                 you're also contributing to a greener planet. For each order, they plant a tree through the National Forest Foundation.</p>
                             </div>
 
-                            <div className="col-md-4 col-lg mt-3 mt-lg-0">
+                            <div className="col-md-4 col-lg-3 mt-3 mt-lg-0 align-self-start">
                                 <h5 className='text-white ff-inter'>Compliance</h5>
 
                                 <p className="gray-font ff-arial m-0">Design Packaging meticulously adheres to all relevant regulations and industry standards. 
@@ -159,7 +162,7 @@ const Footer = () => {
                         <div className="row justify-content-between align-items-center">
                             <div className="col-lg-auto col-md">
                                 <div className="text-center text-md-end">
-                                    <span className="gray-font ff-arial">© 2024 Design Packaging. All Rights Reserved</span>
+                                    <span className="gray-font ff-arial">© 2025 Design Packaging. All Rights Reserved</span>
                                 </div>
                             </div>
 

@@ -22,33 +22,33 @@ const ProductPackagingSec = () => {
     <div className="custom-product-packaging-wrapper">
       {/* First Container with Heading, Description, and Button */}
       <div className="custom-container my-5">
-        <div className="row">
-          {/* Left Column with Heading and Description */}
-          <div className="col-8">
-            <h2 className="custom-section-heading">
-            Custom Design and <span className="green-h2"> Packaging Services</span>
-            </h2>
-           
-            <p className="custom-section-description">
-            One-stop shop for custom design and packaging, from concept to delivery.
-            </p>
-          </div>
+      <div className="row">
+  {/* Left Column with Heading and Description */}
+  <div className="col-12 col-md-8">
+    <h2 className="custom-section-heading">
+      Custom Design and <span className="green-h2"> Packaging Services</span>
+    </h2>
+    <p className="custom-section-description">
+      One-stop shop for custom design and packaging, from concept to delivery.
+    </p>
+  </div>
 
-          {/* Right Column with Button */}
-          <div className="col-4 d-flex align-items-center justify-content-end">
-          {/* <button class="custom-section-button" onclick="window.location.href='/services'">Browse full catalog</button> */}
-          <a href="/services" class="custom-section-button">Browse full catalog</a>
+  {/* Right Column with Button */}
+  <div className="col-12 col-md-4 d-flex align-items-center justify-content-md-end justify-content-center mt-3 mt-md-0">
+    <a href="/services" className="custom-section-button w-100 text-center">
+      Browse full catalog
+    </a>
+  </div>
+</div>
 
-          </div>
-        </div>
       </div>
 
       {/* Second Container with Image Boxes */}
       <div className="custom-container">
-        <div className="row">
+        <div className="row g-3">
           {/* First Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-4 col-12 custom-col-img">
-            <div className="custom-image-box text-center">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
+          <div className="custom-image-box text-center">
               <img src={Article1} className="custom-img-fluid" alt="Image 1" />
               <h4 className="custom-image-heading">Product Packaging</h4>
               <p className="custom-image-description">Complete design and development of product packaging tailored to specific product needs.</p>
@@ -56,7 +56,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Second Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article2} className="custom-img-fluid" alt="Image 2" />
               <h4 className="custom-image-heading">Corrugated Boxes</h4>
@@ -65,7 +65,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Third Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article3} className="custom-img-fluid" alt="Image 3" />
               <h4 className="custom-image-heading">Rigid Boxes</h4>
@@ -74,7 +74,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Fourth Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article4} className="custom-img-fluid" alt="Image 4" />
               <h4 className="custom-image-heading">Box Inserts</h4>
@@ -88,9 +88,9 @@ const ProductPackagingSec = () => {
 
        {/* Second Container with Image Boxes */}
        <div className="custom-container ">
-        <div className="row">
+        <div className="row g-3">
           {/* First Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article5} className="custom-img-fluid" alt="Image 1" />
               <h4 className="custom-image-heading">Paper Shopping Bags</h4>
@@ -99,7 +99,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Second Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article6} className="custom-img-fluid" alt="Image 2" />
               <h4 className="custom-image-heading">Reusable Shopping Bags</h4>
@@ -108,7 +108,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Third Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article7} className="custom-img-fluid" alt="Image 3" />
               <h4 className="custom-image-heading">Mailer Shipping Bags</h4>
@@ -117,7 +117,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Fourth Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article8} className="custom-img-fluid" alt="Image 4" />
               <h4 className="custom-image-heading">Flexible Pouches</h4>
@@ -131,9 +131,9 @@ const ProductPackagingSec = () => {
 
        {/* Second Container with Image Boxes */}
        <div className="custom-container">
-        <div className="row">
+        <div className="row g-3">
           {/* First Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article9} className="custom-img-fluid" alt="Image 1" />
               <h4 className="custom-image-heading">Tin Containers</h4>
@@ -142,7 +142,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Second Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article10} className="custom-img-fluid" alt="Image 2" />
               <h4 className="custom-image-heading">POP Displays</h4>
@@ -151,7 +151,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Third Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article11} className="custom-img-fluid" alt="Image 3" />
               <h4 className="custom-image-heading">Stickers & Labels</h4>
@@ -160,7 +160,7 @@ const ProductPackagingSec = () => {
           </div>
 
           {/* Fourth Column with Image Box */}
-          <div className="col-lg-3 col-md-4 col-sm-6 col-12 custom-col-img">
+          <div className="col-lg-3 col-md-3 col-sm-6 col-12 custom-col-img">
             <div className="custom-image-box text-center">
               <img src={Article12} className="custom-img-fluid" alt="Image 4" />
               <h4 className="custom-image-heading">Tissue Paper & Liners</h4>
