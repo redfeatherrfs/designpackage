@@ -1,5 +1,6 @@
 import React from 'react';
 import "../privacypolicy.css"; // Include your custom CSS
+import { Button } from 'react-bootstrap';
 
 const Privacypolicy = () => {
   return (
@@ -191,6 +192,10 @@ const Privacypolicy = () => {
           Telephone number: (551) 554-3283
         </p>
       </section>
+
+      <Button variant="primary" href="/" className="return-home-btn mt-3">
+              Return to Home
+            </Button>
     </div>
   );
 };
